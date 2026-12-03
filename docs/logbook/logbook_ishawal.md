@@ -1,0 +1,44 @@
+# Logbook — Ishawal Zulkaedah Putri (Data Engineer)
+
+<!-- CATATAN UNTUK ISHAWAL: baris bertanda CEK adalah perkiraan dari isi repo.
+     Sesuaikan tanggal, kegiatan, dan durasi dengan yang benar-benar kamu kerjakan,
+     lalu hapus semua catatan CEK ini sebelum commit. -->
+
+### Senin, 30 November 2026
+- **Dikerjakan:** Mengikuti kick-off kelompok dan pembagian peran; mendapat peran Data Engineer (katalog dan riwayat, pengayaan deskripsi, pseudonimisasi `id_mhs`, kamus data).
+- **Hasil / bukti:** Foto diskusi pembagian peran ![Kick-off 30 Nov](kickoff_30nov.jpg)
+- **Kendala:** Tidak ada.
+- **Rencana besok:** Mempelajari kode awal dosen dan struktur data katalog serta riwayat peminjaman.
+- **Durasi:** 1 jam <!-- CEK durasi -->
+
+### Selasa, 1 Desember 2026
+<!-- CEK: kegiatan hari ini. Kalau belum mengerjakan apa pun, tulis jujur dan durasi 0 jam. -->
+- **Dikerjakan:** Menjalankan kode awal (`kode_awal_k5.py`, seed 5) dan mengeksplorasi data: 120 buku dalam 8 topik, 295 transaksi dari 40 mahasiswa setelah duplikat mahasiswa–buku dibuang.
+- **Hasil / bukti:** Kartu K07; `data/raw/katalog_buku.csv`, `data/raw/riwayat_pinjam.csv`.
+- **Kendala:** Deskripsi buku sintetis sangat pendek (3 kata kunci per buku) dan selalu memuat nama topik.
+- **Rencana besok:** Memperkaya deskripsi buku dan menyiapkan pseudonimisasi `id_mhs`.
+- **Durasi:** 2 jam <!-- CEK durasi -->
+
+### Rabu, 2 Desember 2026
+<!-- CEK: kegiatan hari ini -->
+- **Dikerjakan:**
+  - Mengikuti CP1 daring bersama kelompok.
+  - Menyusun skrip `scripts/siapkan_data.py`: pengayaan deskripsi buku (keterangan level, kata cakupan tambahan, kaitan ke topik tetangga) dengan seed terpisah agar data mentah tidak berubah.
+  - Pseudonimisasi `id_mhs` memakai HMAC-SHA256 dengan salt rahasia di folder `rahasia/` (dikecualikan lewat `.gitignore`).
+- **Hasil / bukti:** Kartu K08, K09; `data/clean/katalog_buku_diperkaya.csv`, `data/clean/riwayat_pinjam_pseudonim.csv`, `data/clean/mahasiswa.csv`.
+- **Kendala:** Menjaga agar data mentah tetap identik dengan kode awal dosen saat menambahkan langkah pengayaan.
+- **Rencana besok:** Membangun database dan menyusun kamus data.
+- **Durasi:** 3 jam <!-- CEK durasi -->
+
+### Kamis, 3 Desember 2026
+- **Dikerjakan:**
+  - Membangun database SQLite `database/perpustakaan.db` (tabel `topik`, `buku`, `mahasiswa`, `peminjaman`, `log_rekomendasi`) dan dump MySQL `database/perpustakaan_mysql.sql`.
+  - Menyusun kamus data `docs/kamus_data.md`, `docs/README_DATA.md`, dan versi Word `database/Kamus_Data_Kelompok5.docx`.
+  - Validasi kualitas data (jumlah baris, kunci unik, relasi antartabel).
+  - Menyerahkan seluruh paket data kepada Rachel untuk di-commit ke repository.
+- **Hasil / bukti:** Kartu K10.
+  - Berkas data, skrip, database, dan kamus data **dikerjakan oleh saya lalu di-commit melalui akun Rachel**: commit `837d6b4` "chore: inisialisasi struktur proyek, data bersih, dan README" (3 Des, 11.56 WIB).
+  - Commit dari akun saya: `0efaaf2` (unggah `Kamus_Data_Kelompok5.docx`, 3 Des, 17.09 WIB).
+- **Kendala:** Berkas data di-commit melalui akun Rachel sehingga belum tercatat atas nama saya di GitHub; mulai sekarang semua pekerjaan saya commit dari akun sendiri.
+- **Rencana besok:** Mengerjakan kartu K11 (tenggat 5 Des): mengeluarkan data raw ber-id asli dari repository karena 30 dari 40 pseudonim dapat dicocokkan ulang dengan data raw, lalu memastikan data raw dapat dibangkitkan ulang lewat skrip.
+- **Durasi:** 4 jam <!-- CEK durasi -->
