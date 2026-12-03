@@ -1,0 +1,296 @@
+id_mhs,urutan,id_buku,topik_favorit
+MHS-06379389,0,B047,pemrograman web|basis data
+MHS-06379389,1,B055,pemrograman web|basis data
+MHS-06379389,2,B103,pemrograman web|basis data
+MHS-06379389,3,B120,pemrograman web|basis data
+MHS-06379389,4,B056,pemrograman web|basis data
+MHS-06379389,5,B099,pemrograman web|basis data
+MHS-06379389,6,B025,pemrograman web|basis data
+MHS-06379389,7,B050,pemrograman web|basis data
+MHS-074ED9AE,0,B036,pemrograman web|jaringan komputer
+MHS-074ED9AE,1,B064,pemrograman web|jaringan komputer
+MHS-074ED9AE,2,B032,pemrograman web|jaringan komputer
+MHS-074ED9AE,3,B053,pemrograman web|jaringan komputer
+MHS-074ED9AE,4,B035,pemrograman web|jaringan komputer
+MHS-074ED9AE,5,B054,pemrograman web|jaringan komputer
+MHS-074ED9AE,6,B038,pemrograman web|jaringan komputer
+MHS-097DA6BF,0,B094,rekayasa perangkat lunak|jaringan komputer
+MHS-097DA6BF,1,B068,rekayasa perangkat lunak|jaringan komputer
+MHS-097DA6BF,2,B045,rekayasa perangkat lunak|jaringan komputer
+MHS-097DA6BF,3,B115,rekayasa perangkat lunak|jaringan komputer
+MHS-097DA6BF,4,B041,rekayasa perangkat lunak|jaringan komputer
+MHS-097DA6BF,5,B072,rekayasa perangkat lunak|jaringan komputer
+MHS-097DA6BF,7,B069,rekayasa perangkat lunak|jaringan komputer
+MHS-0D340709,0,B034,jaringan komputer|kecerdasan buatan
+MHS-0D340709,1,B036,jaringan komputer|kecerdasan buatan
+MHS-0D340709,2,B033,jaringan komputer|kecerdasan buatan
+MHS-0D340709,3,B032,jaringan komputer|kecerdasan buatan
+MHS-0D340709,4,B015,jaringan komputer|kecerdasan buatan
+MHS-0D340709,5,B095,jaringan komputer|kecerdasan buatan
+MHS-0D340709,6,B041,jaringan komputer|kecerdasan buatan
+MHS-0D340709,7,B011,jaringan komputer|kecerdasan buatan
+MHS-1E11353B,0,B117,pemrograman web|matematika komputasi
+MHS-1E11353B,1,B118,pemrograman web|matematika komputasi
+MHS-1E11353B,2,B047,pemrograman web|matematika komputasi
+MHS-1E11353B,3,B042,pemrograman web|matematika komputasi
+MHS-1E11353B,4,B120,pemrograman web|matematika komputasi
+MHS-1E11353B,5,B108,pemrograman web|matematika komputasi
+MHS-1E11353B,6,B049,pemrograman web|matematika komputasi
+MHS-1E11353B,7,B111,pemrograman web|matematika komputasi
+MHS-20542D2B,0,B017,grafika multimedia|basis data
+MHS-20542D2B,1,B029,grafika multimedia|basis data
+MHS-20542D2B,2,B030,grafika multimedia|basis data
+MHS-20542D2B,3,B022,grafika multimedia|basis data
+MHS-20542D2B,5,B027,grafika multimedia|basis data
+MHS-20542D2B,6,B026,grafika multimedia|basis data
+MHS-20542D2B,7,B086,grafika multimedia|basis data
+MHS-2445CE8C,0,B060,pemrograman web|matematika komputasi
+MHS-2445CE8C,2,B054,pemrograman web|matematika komputasi
+MHS-2445CE8C,3,B052,pemrograman web|matematika komputasi
+MHS-2445CE8C,4,B050,pemrograman web|matematika komputasi
+MHS-2445CE8C,6,B048,pemrograman web|matematika komputasi
+MHS-2445CE8C,7,B110,pemrograman web|matematika komputasi
+MHS-25ABD272,0,B075,rekayasa perangkat lunak|kecerdasan buatan
+MHS-25ABD272,1,B013,rekayasa perangkat lunak|kecerdasan buatan
+MHS-25ABD272,2,B005,rekayasa perangkat lunak|kecerdasan buatan
+MHS-25ABD272,4,B063,rekayasa perangkat lunak|kecerdasan buatan
+MHS-25ABD272,5,B023,rekayasa perangkat lunak|kecerdasan buatan
+MHS-25ABD272,6,B070,rekayasa perangkat lunak|kecerdasan buatan
+MHS-25ABD272,7,B008,rekayasa perangkat lunak|kecerdasan buatan
+MHS-25D63F3B,0,B002,grafika multimedia|kecerdasan buatan
+MHS-25D63F3B,1,B102,grafika multimedia|kecerdasan buatan
+MHS-25D63F3B,2,B104,grafika multimedia|kecerdasan buatan
+MHS-25D63F3B,3,B105,grafika multimedia|kecerdasan buatan
+MHS-25D63F3B,4,B007,grafika multimedia|kecerdasan buatan
+MHS-25D63F3B,5,B091,grafika multimedia|kecerdasan buatan
+MHS-25D63F3B,6,B096,grafika multimedia|kecerdasan buatan
+MHS-25D63F3B,7,B101,grafika multimedia|kecerdasan buatan
+MHS-2CDD8F5B,0,B084,jaringan komputer|basis data
+MHS-2CDD8F5B,1,B042,jaringan komputer|basis data
+MHS-2CDD8F5B,3,B069,jaringan komputer|basis data
+MHS-2CDD8F5B,4,B029,jaringan komputer|basis data
+MHS-2CDD8F5B,5,B027,jaringan komputer|basis data
+MHS-2CDD8F5B,6,B017,jaringan komputer|basis data
+MHS-2CDD8F5B,7,B038,jaringan komputer|basis data
+MHS-3419DA9B,0,B032,jaringan komputer|matematika komputasi
+MHS-3419DA9B,1,B117,jaringan komputer|matematika komputasi
+MHS-3419DA9B,2,B033,jaringan komputer|matematika komputasi
+MHS-3419DA9B,3,B006,jaringan komputer|matematika komputasi
+MHS-3419DA9B,4,B116,jaringan komputer|matematika komputasi
+MHS-3419DA9B,5,B114,jaringan komputer|matematika komputasi
+MHS-3419DA9B,7,B042,jaringan komputer|matematika komputasi
+MHS-46F8E01C,0,B120,matematika komputasi|pemrograman web
+MHS-46F8E01C,1,B110,matematika komputasi|pemrograman web
+MHS-46F8E01C,2,B113,matematika komputasi|pemrograman web
+MHS-46F8E01C,3,B053,matematika komputasi|pemrograman web
+MHS-46F8E01C,4,B059,matematika komputasi|pemrograman web
+MHS-46F8E01C,5,B102,matematika komputasi|pemrograman web
+MHS-46F8E01C,6,B119,matematika komputasi|pemrograman web
+MHS-46F8E01C,7,B116,matematika komputasi|pemrograman web
+MHS-4F8496BC,0,B034,rekayasa perangkat lunak|jaringan komputer
+MHS-4F8496BC,1,B068,rekayasa perangkat lunak|jaringan komputer
+MHS-4F8496BC,2,B033,rekayasa perangkat lunak|jaringan komputer
+MHS-4F8496BC,3,B105,rekayasa perangkat lunak|jaringan komputer
+MHS-4F8496BC,4,B045,rekayasa perangkat lunak|jaringan komputer
+MHS-4F8496BC,5,B075,rekayasa perangkat lunak|jaringan komputer
+MHS-4F8496BC,6,B069,rekayasa perangkat lunak|jaringan komputer
+MHS-4F8496BC,7,B061,rekayasa perangkat lunak|jaringan komputer
+MHS-4FDAFBC2,0,B087,grafika multimedia|kecerdasan buatan
+MHS-4FDAFBC2,1,B101,grafika multimedia|kecerdasan buatan
+MHS-4FDAFBC2,2,B096,grafika multimedia|kecerdasan buatan
+MHS-4FDAFBC2,3,B103,grafika multimedia|kecerdasan buatan
+MHS-4FDAFBC2,4,B091,grafika multimedia|kecerdasan buatan
+MHS-4FDAFBC2,5,B092,grafika multimedia|kecerdasan buatan
+MHS-4FDAFBC2,6,B098,grafika multimedia|kecerdasan buatan
+MHS-4FDAFBC2,7,B014,grafika multimedia|kecerdasan buatan
+MHS-5104D78C,0,B074,rekayasa perangkat lunak|grafika multimedia
+MHS-5104D78C,1,B105,rekayasa perangkat lunak|grafika multimedia
+MHS-5104D78C,2,B065,rekayasa perangkat lunak|grafika multimedia
+MHS-5104D78C,3,B070,rekayasa perangkat lunak|grafika multimedia
+MHS-5104D78C,4,B062,rekayasa perangkat lunak|grafika multimedia
+MHS-5104D78C,5,B067,rekayasa perangkat lunak|grafika multimedia
+MHS-5104D78C,6,B011,rekayasa perangkat lunak|grafika multimedia
+MHS-5104D78C,7,B102,rekayasa perangkat lunak|grafika multimedia
+MHS-56555B80,0,B103,grafika multimedia|matematika komputasi
+MHS-56555B80,1,B118,grafika multimedia|matematika komputasi
+MHS-56555B80,2,B113,grafika multimedia|matematika komputasi
+MHS-56555B80,3,B117,grafika multimedia|matematika komputasi
+MHS-56555B80,4,B092,grafika multimedia|matematika komputasi
+MHS-56555B80,5,B108,grafika multimedia|matematika komputasi
+MHS-56555B80,7,B114,grafika multimedia|matematika komputasi
+MHS-5E0B4FBE,0,B101,kecerdasan buatan|grafika multimedia
+MHS-5E0B4FBE,1,B014,kecerdasan buatan|grafika multimedia
+MHS-5E0B4FBE,2,B003,kecerdasan buatan|grafika multimedia
+MHS-5E0B4FBE,3,B096,kecerdasan buatan|grafika multimedia
+MHS-5E0B4FBE,4,B099,kecerdasan buatan|grafika multimedia
+MHS-5E0B4FBE,5,B013,kecerdasan buatan|grafika multimedia
+MHS-5E0B4FBE,6,B105,kecerdasan buatan|grafika multimedia
+MHS-5E0B4FBE,7,B008,kecerdasan buatan|grafika multimedia
+MHS-5F070B09,0,B028,basis data|kecerdasan buatan
+MHS-5F070B09,1,B015,basis data|kecerdasan buatan
+MHS-5F070B09,2,B014,basis data|kecerdasan buatan
+MHS-5F070B09,3,B022,basis data|kecerdasan buatan
+MHS-5F070B09,5,B012,basis data|kecerdasan buatan
+MHS-5F070B09,6,B020,basis data|kecerdasan buatan
+MHS-5F070B09,7,B018,basis data|kecerdasan buatan
+MHS-613FD774,0,B058,pemrograman web|grafika multimedia
+MHS-613FD774,1,B099,pemrograman web|grafika multimedia
+MHS-613FD774,2,B031,pemrograman web|grafika multimedia
+MHS-613FD774,4,B094,pemrograman web|grafika multimedia
+MHS-613FD774,5,B100,pemrograman web|grafika multimedia
+MHS-613FD774,6,B048,pemrograman web|grafika multimedia
+MHS-613FD774,7,B015,pemrograman web|grafika multimedia
+MHS-7527BF72,0,B020,rekayasa perangkat lunak|keamanan siber
+MHS-7527BF72,1,B090,rekayasa perangkat lunak|keamanan siber
+MHS-7527BF72,2,B086,rekayasa perangkat lunak|keamanan siber
+MHS-7527BF72,3,B063,rekayasa perangkat lunak|keamanan siber
+MHS-7527BF72,4,B073,rekayasa perangkat lunak|keamanan siber
+MHS-7527BF72,5,B041,rekayasa perangkat lunak|keamanan siber
+MHS-7527BF72,6,B081,rekayasa perangkat lunak|keamanan siber
+MHS-7527BF72,7,B089,rekayasa perangkat lunak|keamanan siber
+MHS-79B1E8CF,0,B111,matematika komputasi|keamanan siber
+MHS-79B1E8CF,1,B108,matematika komputasi|keamanan siber
+MHS-79B1E8CF,2,B116,matematika komputasi|keamanan siber
+MHS-79B1E8CF,3,B077,matematika komputasi|keamanan siber
+MHS-79B1E8CF,4,B117,matematika komputasi|keamanan siber
+MHS-79B1E8CF,5,B081,matematika komputasi|keamanan siber
+MHS-79B1E8CF,6,B082,matematika komputasi|keamanan siber
+MHS-7EA6FD72,0,B015,kecerdasan buatan|matematika komputasi
+MHS-7EA6FD72,1,B013,kecerdasan buatan|matematika komputasi
+MHS-7EA6FD72,2,B012,kecerdasan buatan|matematika komputasi
+MHS-7EA6FD72,3,B003,kecerdasan buatan|matematika komputasi
+MHS-7EA6FD72,4,B055,kecerdasan buatan|matematika komputasi
+MHS-7EA6FD72,5,B106,kecerdasan buatan|matematika komputasi
+MHS-7EA6FD72,6,B010,kecerdasan buatan|matematika komputasi
+MHS-7EA6FD72,7,B110,kecerdasan buatan|matematika komputasi
+MHS-8558C21E,0,B079,keamanan siber|kecerdasan buatan
+MHS-8558C21E,1,B005,keamanan siber|kecerdasan buatan
+MHS-8558C21E,3,B090,keamanan siber|kecerdasan buatan
+MHS-8558C21E,4,B082,keamanan siber|kecerdasan buatan
+MHS-8558C21E,5,B077,keamanan siber|kecerdasan buatan
+MHS-8558C21E,6,B107,keamanan siber|kecerdasan buatan
+MHS-8558C21E,7,B043,keamanan siber|kecerdasan buatan
+MHS-882B4AE6,0,B067,keamanan siber|rekayasa perangkat lunak
+MHS-882B4AE6,1,B002,keamanan siber|rekayasa perangkat lunak
+MHS-882B4AE6,2,B073,keamanan siber|rekayasa perangkat lunak
+MHS-882B4AE6,3,B113,keamanan siber|rekayasa perangkat lunak
+MHS-882B4AE6,4,B090,keamanan siber|rekayasa perangkat lunak
+MHS-882B4AE6,5,B085,keamanan siber|rekayasa perangkat lunak
+MHS-882B4AE6,6,B074,keamanan siber|rekayasa perangkat lunak
+MHS-882B4AE6,7,B071,keamanan siber|rekayasa perangkat lunak
+MHS-96F8B653,0,B009,keamanan siber|kecerdasan buatan
+MHS-96F8B653,1,B087,keamanan siber|kecerdasan buatan
+MHS-96F8B653,3,B080,keamanan siber|kecerdasan buatan
+MHS-96F8B653,4,B078,keamanan siber|kecerdasan buatan
+MHS-96F8B653,5,B019,keamanan siber|kecerdasan buatan
+MHS-96F8B653,7,B006,keamanan siber|kecerdasan buatan
+MHS-9BC980FE,0,B027,rekayasa perangkat lunak|basis data
+MHS-9BC980FE,1,B061,rekayasa perangkat lunak|basis data
+MHS-9BC980FE,2,B065,rekayasa perangkat lunak|basis data
+MHS-9BC980FE,3,B071,rekayasa perangkat lunak|basis data
+MHS-9BC980FE,4,B017,rekayasa perangkat lunak|basis data
+MHS-9BC980FE,5,B021,rekayasa perangkat lunak|basis data
+MHS-9BC980FE,6,B069,rekayasa perangkat lunak|basis data
+MHS-9BC980FE,7,B066,rekayasa perangkat lunak|basis data
+MHS-AF4C29E3,0,B045,jaringan komputer|basis data
+MHS-AF4C29E3,1,B028,jaringan komputer|basis data
+MHS-AF4C29E3,2,B025,jaringan komputer|basis data
+MHS-AF4C29E3,3,B038,jaringan komputer|basis data
+MHS-AF4C29E3,4,B026,jaringan komputer|basis data
+MHS-AF4C29E3,5,B043,jaringan komputer|basis data
+MHS-AF4C29E3,7,B087,jaringan komputer|basis data
+MHS-B58ECB47,0,B074,rekayasa perangkat lunak|jaringan komputer
+MHS-B58ECB47,1,B102,rekayasa perangkat lunak|jaringan komputer
+MHS-B58ECB47,2,B092,rekayasa perangkat lunak|jaringan komputer
+MHS-B58ECB47,3,B036,rekayasa perangkat lunak|jaringan komputer
+MHS-B58ECB47,4,B061,rekayasa perangkat lunak|jaringan komputer
+MHS-B58ECB47,5,B064,rekayasa perangkat lunak|jaringan komputer
+MHS-B58ECB47,6,B069,rekayasa perangkat lunak|jaringan komputer
+MHS-B58ECB47,7,B065,rekayasa perangkat lunak|jaringan komputer
+MHS-BF52A12D,0,B082,grafika multimedia|keamanan siber
+MHS-BF52A12D,1,B086,grafika multimedia|keamanan siber
+MHS-BF52A12D,2,B077,grafika multimedia|keamanan siber
+MHS-BF52A12D,3,B102,grafika multimedia|keamanan siber
+MHS-BF52A12D,4,B090,grafika multimedia|keamanan siber
+MHS-BF52A12D,5,B080,grafika multimedia|keamanan siber
+MHS-BF52A12D,6,B030,grafika multimedia|keamanan siber
+MHS-BF52A12D,7,B103,grafika multimedia|keamanan siber
+MHS-C4C7D062,0,B060,pemrograman web|matematika komputasi
+MHS-C4C7D062,1,B116,pemrograman web|matematika komputasi
+MHS-C4C7D062,2,B054,pemrograman web|matematika komputasi
+MHS-C4C7D062,3,B082,pemrograman web|matematika komputasi
+MHS-C4C7D062,4,B113,pemrograman web|matematika komputasi
+MHS-C4C7D062,6,B106,pemrograman web|matematika komputasi
+MHS-C4C7D062,7,B108,pemrograman web|matematika komputasi
+MHS-C4D4DE80,0,B093,pemrograman web|grafika multimedia
+MHS-C4D4DE80,1,B056,pemrograman web|grafika multimedia
+MHS-C4D4DE80,2,B103,pemrograman web|grafika multimedia
+MHS-C4D4DE80,3,B046,pemrograman web|grafika multimedia
+MHS-C4D4DE80,5,B094,pemrograman web|grafika multimedia
+MHS-C4D4DE80,6,B057,pemrograman web|grafika multimedia
+MHS-C4D4DE80,7,B016,pemrograman web|grafika multimedia
+MHS-D1CDD423,0,B113,pemrograman web|matematika komputasi
+MHS-D1CDD423,1,B107,pemrograman web|matematika komputasi
+MHS-D1CDD423,2,B057,pemrograman web|matematika komputasi
+MHS-D1CDD423,3,B017,pemrograman web|matematika komputasi
+MHS-D1CDD423,5,B111,pemrograman web|matematika komputasi
+MHS-D1CDD423,6,B106,pemrograman web|matematika komputasi
+MHS-D1CDD423,7,B050,pemrograman web|matematika komputasi
+MHS-DC0BE952,0,B112,basis data|matematika komputasi
+MHS-DC0BE952,1,B110,basis data|matematika komputasi
+MHS-DC0BE952,2,B021,basis data|matematika komputasi
+MHS-DC0BE952,3,B029,basis data|matematika komputasi
+MHS-DC0BE952,4,B022,basis data|matematika komputasi
+MHS-DC0BE952,6,B020,basis data|matematika komputasi
+MHS-DC0BE952,7,B111,basis data|matematika komputasi
+MHS-DF277914,0,B034,kecerdasan buatan|jaringan komputer
+MHS-DF277914,1,B010,kecerdasan buatan|jaringan komputer
+MHS-DF277914,2,B009,kecerdasan buatan|jaringan komputer
+MHS-DF277914,3,B015,kecerdasan buatan|jaringan komputer
+MHS-DF277914,4,B039,kecerdasan buatan|jaringan komputer
+MHS-DF277914,6,B024,kecerdasan buatan|jaringan komputer
+MHS-DF277914,7,B002,kecerdasan buatan|jaringan komputer
+MHS-E40D5DF6,0,B049,pemrograman web|matematika komputasi
+MHS-E40D5DF6,1,B091,pemrograman web|matematika komputasi
+MHS-E40D5DF6,2,B047,pemrograman web|matematika komputasi
+MHS-E40D5DF6,3,B050,pemrograman web|matematika komputasi
+MHS-E40D5DF6,4,B106,pemrograman web|matematika komputasi
+MHS-E40D5DF6,5,B057,pemrograman web|matematika komputasi
+MHS-E40D5DF6,6,B115,pemrograman web|matematika komputasi
+MHS-E40D5DF6,7,B116,pemrograman web|matematika komputasi
+MHS-EE6B5E87,0,B076,keamanan siber|jaringan komputer
+MHS-EE6B5E87,1,B043,keamanan siber|jaringan komputer
+MHS-EE6B5E87,2,B083,keamanan siber|jaringan komputer
+MHS-EE6B5E87,3,B035,keamanan siber|jaringan komputer
+MHS-EE6B5E87,4,B048,keamanan siber|jaringan komputer
+MHS-EE6B5E87,6,B090,keamanan siber|jaringan komputer
+MHS-EE6B5E87,7,B031,keamanan siber|jaringan komputer
+MHS-F26652CE,0,B082,pemrograman web|keamanan siber
+MHS-F26652CE,1,B052,pemrograman web|keamanan siber
+MHS-F26652CE,2,B085,pemrograman web|keamanan siber
+MHS-F26652CE,3,B077,pemrograman web|keamanan siber
+MHS-F26652CE,4,B088,pemrograman web|keamanan siber
+MHS-F26652CE,5,B047,pemrograman web|keamanan siber
+MHS-F26652CE,6,B056,pemrograman web|keamanan siber
+MHS-F26652CE,7,B084,pemrograman web|keamanan siber
+MHS-FCD746DA,0,B073,pemrograman web|rekayasa perangkat lunak
+MHS-FCD746DA,1,B072,pemrograman web|rekayasa perangkat lunak
+MHS-FCD746DA,2,B049,pemrograman web|rekayasa perangkat lunak
+MHS-FCD746DA,4,B062,pemrograman web|rekayasa perangkat lunak
+MHS-FCD746DA,5,B074,pemrograman web|rekayasa perangkat lunak
+MHS-FCD746DA,6,B053,pemrograman web|rekayasa perangkat lunak
+MHS-FE1A66E6,0,B038,kecerdasan buatan|jaringan komputer
+MHS-FE1A66E6,1,B033,kecerdasan buatan|jaringan komputer
+MHS-FE1A66E6,2,B042,kecerdasan buatan|jaringan komputer
+MHS-FE1A66E6,3,B060,kecerdasan buatan|jaringan komputer
+MHS-FE1A66E6,4,B039,kecerdasan buatan|jaringan komputer
+MHS-FE1A66E6,5,B001,kecerdasan buatan|jaringan komputer
+MHS-FE1A66E6,6,B066,kecerdasan buatan|jaringan komputer
+MHS-FE1A66E6,7,B003,kecerdasan buatan|jaringan komputer
+MHS-FFEE4C5C,0,B058,pemrograman web|basis data
+MHS-FFEE4C5C,1,B039,pemrograman web|basis data
+MHS-FFEE4C5C,2,B048,pemrograman web|basis data
+MHS-FFEE4C5C,3,B060,pemrograman web|basis data
+MHS-FFEE4C5C,5,B021,pemrograman web|basis data
+MHS-FFEE4C5C,6,B026,pemrograman web|basis data
+MHS-FFEE4C5C,7,B047,pemrograman web|basis data

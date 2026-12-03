@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environments
+.venv/
+venv/
+
+# Jupyter & OS
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
+
+# Data rahasia pseudonimisasi (JANGAN di-commit)
+rahasia/
+
+# Referensi PDF modul dosen & catatan rencana lokal (tidak ikut di-push ke GitHub)
+Refrensi/
+plan.md
