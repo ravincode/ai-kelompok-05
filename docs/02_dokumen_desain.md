@@ -144,18 +144,19 @@ Contoh respons `GET /rekomendasi/MHS-06379389`:
 
 ### 7.2 Log SQLite
 
-Tabel `log_rekomendasi` di `database/perpustakaan.db`:
+Tabel `log_rekomendasi` sudah disiapkan Data Engineer di `database/perpustakaan.db` (skema sesuai `docs/kamus_data.md`):
 
 | Kolom | Tipe | Keterangan |
 |---|---|---|
-| `id_log` | INTEGER PK | Otomatis |
-| `waktu` | TEXT | ISO 8601, WIB |
-| `endpoint` | TEXT | `/rekomendasi` atau `/buku/mirip` |
-| `id_mhs` | TEXT | Pseudonim saja |
-| `mode` | TEXT | `personal`, `cold_start`, `non_personal` |
-| `id_buku_rekomendasi` | TEXT | Daftar `id_buku` hasil, dipisah koma |
-| `status_http` | INTEGER | 200 / 404 |
-| `latensi_ms` | REAL | Waktu proses |
+| `id_log` | INTEGER PK AUTOINCREMENT | Otomatis |
+| `waktu` | TEXT, default `datetime('now','localtime')` | Waktu permintaan |
+| `endpoint` | TEXT, wajib | `/rekomendasi` atau `/buku/mirip` |
+| `id_mhs` | TEXT | Pseudonim saja (kosong untuk `/buku/mirip`) |
+| `id_buku` | TEXT | Hanya diisi untuk `/buku/<id_buku>/mirip` (buku yang dicari, bukan riwayat pinjam) |
+| `jumlah_hasil` | INTEGER | Jumlah buku yang dikembalikan |
+| `status_http` | INTEGER, wajib | 200 / 404 |
+
+Usulan tambahan untuk App Engineer (opsional, disepakati sebelum 9 Des): kolom `mode` (`personal`, `cold_start`, `non_personal`) dan `latensi_ms`, agar pustakawan dapat melihat statistik pemakaian tanpa data pribadi (kebutuhan K8).
 
 Log **tidak** menyimpan judul atau id buku yang pernah dipinjam pengguna (skenario uji 6).
 
