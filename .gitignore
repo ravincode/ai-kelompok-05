@@ -19,3 +19,6 @@ rahasia/
 # Referensi PDF modul dosen & catatan rencana lokal (tidak ikut di-push ke GitHub)
 Refrensi/
 plan.md
+
+# Data mentah berisi id mahasiswa asli (K11) — dibangkitkan lokal oleh scripts/siapkan_data.py
+data/raw/riwayat_pinjam.csv
