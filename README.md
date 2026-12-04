@@ -13,7 +13,7 @@ Sistem ini mengimplementasikan rekomendasi buku perpustakaan berbasis konten (*C
 ├── data/
 │   ├── raw/
 │   │   ├── katalog_buku.csv               # Katalog buku mentah (sintetis, seed 5)
-│   │   └── riwayat_pinjam.csv             # Riwayat peminjaman mentah
+│   │   └── riwayat_pinjam.csv             # TIDAK di-commit (berisi id asli); dibuat lokal oleh scripts/siapkan_data.py
 │   └── clean/
 │       ├── katalog_buku_diperkaya.csv     # Katalog buku dengan deskripsi diperkaya
 │       ├── riwayat_pinjam_pseudonim.csv   # Riwayat peminjaman dengan id_mhs pseudonim
