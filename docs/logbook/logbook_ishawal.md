@@ -1,26 +1,20 @@
 # Logbook — Ishawal Zulkaedah Putri (Data Engineer)
 
-<!-- CATATAN UNTUK ISHAWAL: baris bertanda CEK adalah perkiraan dari isi repo.
-     Sesuaikan tanggal, kegiatan, dan durasi dengan yang benar-benar kamu kerjakan,
-     lalu hapus semua catatan CEK ini sebelum commit. -->
-
 ### Senin, 30 November 2026
 - **Dikerjakan:** Mengikuti kick-off kelompok dan pembagian peran; mendapat peran Data Engineer (katalog dan riwayat, pengayaan deskripsi, pseudonimisasi `id_mhs`, kamus data).
 - **Hasil / bukti:** Foto diskusi pembagian peran ![Kick-off 30 Nov](kickoff_30nov.jpg)
 - **Kendala:** Tidak ada.
 - **Rencana besok:** Mempelajari kode awal dosen dan struktur data katalog serta riwayat peminjaman.
-- **Durasi:** 1 jam <!-- CEK durasi -->
+- **Durasi:** 1 jam
 
 ### Selasa, 1 Desember 2026
-<!-- CEK: kegiatan hari ini. Kalau belum mengerjakan apa pun, tulis jujur dan durasi 0 jam. -->
 - **Dikerjakan:** Menjalankan kode awal (`kode_awal_k5.py`, seed 5) dan mengeksplorasi data: 120 buku dalam 8 topik, 295 transaksi dari 40 mahasiswa setelah duplikat mahasiswa–buku dibuang.
 - **Hasil / bukti:** Kartu K07; `data/raw/katalog_buku.csv`, `data/raw/riwayat_pinjam.csv`.
 - **Kendala:** Deskripsi buku sintetis sangat pendek (3 kata kunci per buku) dan selalu memuat nama topik.
 - **Rencana besok:** Memperkaya deskripsi buku dan menyiapkan pseudonimisasi `id_mhs`.
-- **Durasi:** 2 jam <!-- CEK durasi -->
+- **Durasi:** 2 jam
 
 ### Rabu, 2 Desember 2026
-<!-- CEK: kegiatan hari ini -->
 - **Dikerjakan:**
   - Mengikuti CP1 daring bersama kelompok.
   - Menyusun skrip `scripts/siapkan_data.py`: pengayaan deskripsi buku (keterangan level, kata cakupan tambahan, kaitan ke topik tetangga) dengan seed terpisah agar data mentah tidak berubah.
@@ -28,7 +22,7 @@
 - **Hasil / bukti:** Kartu K08, K09; `data/clean/katalog_buku_diperkaya.csv`, `data/clean/riwayat_pinjam_pseudonim.csv`, `data/clean/mahasiswa.csv`.
 - **Kendala:** Menjaga agar data mentah tetap identik dengan kode awal dosen saat menambahkan langkah pengayaan.
 - **Rencana besok:** Membangun database dan menyusun kamus data.
-- **Durasi:** 3 jam <!-- CEK durasi -->
+- **Durasi:** 3 jam
 
 ### Kamis, 3 Desember 2026
 - **Dikerjakan:**
@@ -41,4 +35,11 @@
   - Commit dari akun saya: `0efaaf2` (unggah `Kamus_Data_Kelompok5.docx`, 3 Des, 17.09 WIB).
 - **Kendala:** Berkas data di-commit melalui akun Rachel sehingga belum tercatat atas nama saya di GitHub; mulai sekarang semua pekerjaan saya commit dari akun sendiri.
 - **Rencana besok:** Mengerjakan kartu K11 (tenggat 5 Des): mengeluarkan data raw ber-id asli dari repository karena 30 dari 40 pseudonim dapat dicocokkan ulang dengan data raw, lalu memastikan data raw dapat dibangkitkan ulang lewat skrip.
-- **Durasi:** 4 jam <!-- CEK durasi -->
+- **Durasi:** 4 jam
+
+### Jumat, 4 Desember 2026
+- **Dikerjakan:** Mengerjakan kartu K11: menghapus `data/raw/riwayat_pinjam.csv` (berisi id mahasiswa asli M01–M40) dari repository, menambahkannya ke `.gitignore`, dan memperbarui keterangan di `README.md`.
+- **Hasil / bukti:** Kartu K11; commit "data: hapus riwayat pinjam mentah ber-id asli (K11)", "data: abaikan data mentah ber-id asli di gitignore (K11)", "docs: catat data mentah tidak di-commit (K11)".
+- **Kendala:** Berkas mentah sebelumnya dapat dicocokkan baris per baris dengan berkas pseudonim sehingga 30 dari 40 pseudonim dapat dibuka. Berkas masih ada di riwayat commit lama; karena datanya sintetis, riwayat tidak ditulis ulang, cukup didokumentasikan.
+- **Rencana besok:** Membantu QA memeriksa privasi data dan menyiapkan bahan Bab 3 laporan (data dan metode).
+- **Durasi:** 1 jam
