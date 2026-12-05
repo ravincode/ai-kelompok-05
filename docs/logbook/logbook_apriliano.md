@@ -35,3 +35,26 @@
   - Pekerjaan data Ishawal di-commit lewat akun Rachel, sehingga perlu dicatat di kartu dan logbook.
 - **Rencana besok:** Mengunggah temuan review ke grup sebagai bahan stand-up; memastikan semua anggota membuat logbook dari akun sendiri; memantau kartu K11, K16, K38; meminta Aziz mulai kerangka Flask.
 - **Durasi:** 6 jam
+
+### Jumat, 4 Desember 2026
+- **Dikerjakan:**
+  - Mengunggah L1 (Project Charter), L2 (dokumen desain + repository), dan L3 (Kanban + logbook) ke LMS; memindahkan kartu K04, K05, K06 ke Done.
+  - Mengirim stand-up dan daftar tugas mingguan ke grup berdasarkan hasil review repository (K11, K16, K38, K20–K24, K25–K27).
+  - Membagikan panduan logbook dan Kanban (PDF) kepada anggota; memantau pembuatan logbook anggota.
+  - Memantau pengerjaan K11 oleh Ishawal (hapus data mentah ber-id asli, `.gitignore`, README).
+- **Hasil / bukti:** Kartu K04, K05, K06 (Done); K11 (In review); issue #2 untuk kartu K18; logbook Ishawal dan Aziz masuk ke repository.
+- **Kendala:** Logbook Rachel dan Aqsha belum ada; aplikasi Flask belum dimulai.
+- **Rencana besok:** Review hasil K11, K16, dan K38; mengingatkan anggota yang belum membuat logbook; mulai menyusun slide CP2.
+- **Durasi:** 2 jam
+
+### Sabtu, 5 Desember 2026
+- **Dikerjakan:**
+  - Review K11 (Ishawal): `data/raw/riwayat_pinjam.csv` sudah terhapus, `.gitignore` dan README sudah diperbarui.
+  - Review K16 dan K38 (Rachel): pemilihan model kini memakai data validasi (buku kedua terakhir), uji final dijalankan sekali pada buku terakhir; model terpilih E5 (re-ranking maks 3/topik) dengan HitRate@5 = 0,225, keberagaman dan coverage memenuhi target; angka coverage baseline sudah konsisten.
+  - Memindahkan kartu K11, K16, K38 ke Done.
+  - Mengecek status logbook dan commit semua anggota; mengingatkan Aqsha (belum ada commit) dan Aziz (logbook baru sampai 30 Nov, Flask belum dimulai).
+  - Mulai menyusun slide presentasi progres CP2 (K19).
+- **Hasil / bukti:** Kartu K11, K16, K38 (Done); K19 (In progress); commit Rachel `be6136a` (split validasi) dan `6c22cd2` (logbook Rachel).
+- **Kendala:** Aqsha belum memiliki commit sama sekali; Flask (tenggat 9 Des) belum dimulai sehingga berisiko terlambat.
+- **Rencana besok:** Memeriksa L4 dari Rachel sebelum diunggah; menyelesaikan slide CP2.
+- **Durasi:** 2 jam
