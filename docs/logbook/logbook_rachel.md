@@ -1,0 +1,53 @@
+# Logbook — Rachel Vindelito Ramadhan (Model Engineer)
+
+### Senin, 30 November 2026
+- **Dikerjakan:** Mengikuti kick-off kelompok dan pembagian peran; mendapat peran Model Engineer (baseline populer, TF-IDF, varian representasi teks, evaluasi leave-one-out, re-ranking keberagaman, dan cold start).
+- **Hasil / bukti:** Foto diskusi pembagian peran ![Kick-off 30 Nov](kickoff_30nov.jpg); pembagian peran di `README.md` dan `docs/01_project_charter.md`.
+- **Kendala:** Tidak ada.
+- **Rencana besok:** Mempelajari Panduan Proyek Kelompok 5, Modul 6, dan Modul 7 sambil menunggu paket data dari Data Engineer.
+- **Durasi:** 1 jam
+
+### Selasa, 1 Desember 2026
+- **Dikerjakan:** Mempelajari spesifikasi teknis Kelompok 5 (metrik HitRate@5, Precision@5 topik, keberagaman, coverage), pola serialisasi model `joblib` pada Modul 6, serta prinsip evaluasi bebas data leakage pada Modul 7.
+- **Hasil / bukti:** Catatan rencana eksperimen lokal untuk baseline dan varian TF-IDF.
+- **Kendala:** Belum bisa menjalankan eksperimen karena paket data bersih masih disiapkan Data Engineer.
+- **Rencana besok:** Mengikuti CP1 daring dan membuat repository GitHub `ai-kelompok-05`.
+- **Durasi:** 1 jam
+
+### Rabu, 2 Desember 2026
+- **Dikerjakan:**
+  - Mengikuti CP1 daring bersama kelompok untuk penyelarasan arsitektur katalog → TF-IDF → profil → ranking → API.
+  - Membuat repository `ai-kelompok-05` di GitHub dan menyiapkan akses kolaborator untuk anggota tim.
+- **Hasil / bukti:** Kartu K03; repository https://github.com/ravincode/ai-kelompok-05.
+- **Kendala:** Paket data final baru selesai keesokan harinya sehingga struktur awal repo baru di-push pada 3 Desember.
+- **Rencana besok:** Mengaudit data dari Data Engineer, merapikan struktur repository, dan membangun baseline serta varian model rekomendasi.
+- **Durasi:** 1,5 jam
+
+### Kamis, 3 Desember 2026
+- **Dikerjakan:**
+  - Mengaudit paket data dari Ishawal (memverifikasi 120 buku, 40 mahasiswa pseudonim `MHS-XXXXXXXX`, 295 transaksi, delimiter `|` pada `topik_favorit`, dan integritas relasi) lalu menata struktur folder proyek, `.gitignore`, `requirements.txt`, dan `README.md`.
+  - Membangun modul `src/recommender.py` (baseline populer, TF-IDF standar, varian teks diperkaya 2× judul + n-gram `(1,2)` + `sublinear_tf`, recency weighting, hybrid ringan, re-ranking maks. 3 buku/topik, cold start, buku serupa, pencarian katalog, serta serialisasi `joblib`).
+  - Menjalankan evaluasi leave-one-out (`src/evaluate.py`), analisis kesalahan (`src/error_analysis.py`), dan validasi skenario model (`src/test_model.py`) dari artefak `models/recommender_model.joblib`.
+- **Hasil / bukti:** Kartu K03, K12, K13, K14, K15, K17; commit `837d6b4` (*catatan: berkas data, skrip, database, dan kamus data di commit ini adalah hasil kerja Ishawal yang diunggah melalui akun saya*), commit `53e25d8`, dan Pull Request #1 (`6d3db4e`); berkas `src/recommender.py`, `src/evaluate.py`, `src/error_analysis.py`, `src/test_model.py`, `models/recommender_model.joblib`, `results/hasil_evaluasi.csv`, `results/hasil_evaluasi.md`, `results/analisis_kesalahan.md`.
+- **Kendala:** Pemilihan model terbaik pada evaluasi awal masih langsung melihat skor data uji (belum memakai split validasi terpisah); dicatat sebagai perbaikan pada kartu K16.
+- **Rencana besok:** Meninjau dokumen desain, Kanban, dan panduan kontribusi dari PM setelah `git pull`.
+- **Durasi:** 5 jam
+
+### Jumat, 4 Desember 2026
+- **Dikerjakan:** Belum ada kemajuan kode pada hari ini; memantau perkembangan commit K11 dari Data Engineer dan pembaruan dokumen tim di repository.
+- **Hasil / bukti:** —
+- **Kendala:** Berbagi waktu dengan jadwal perkuliahan dan tugas mata kuliah lain.
+- **Rencana besok:** Melakukan `git pull` terbaru, membuat logbook harian di repo, serta mengerjakan split validasi (K16) dan menyiapkan luaran L4 (K18).
+- **Durasi:** 0 jam
+
+### Sabtu, 5 Desember 2026
+- **Dikerjakan:**
+  - Melakukan `git pull` terbaru dan meninjau `docs/01_project_charter.md`, `docs/02_dokumen_desain.md`, `docs/03_kanban.md`, serta `CONTRIBUTING.md`; memastikan penghapusan `data/raw/riwayat_pinjam.csv` (K11) tidak berdampak pada kode di `src/`.
+  - Menyelesaikan kartu **K16**: memperbarui `src/evaluate.py` dengan skema evaluasi 3-split (Latih–Validasi–Uji) bebas *data leakage* untuk memilih model terbaik secara objektif pada tahap validasi (`E0–E6`) lalu menguji sekali di akhir.
+  - Menyelesaikan kartu **K38**: menyeragamkan perhitungan `Baseline Populer` memakai fungsi deterministik `hitung_popularitas()` (`jumlah_pinjam` menurun, `id_buku` menaik) agar angka coverage konsisten di seluruh tabel hasil.
+  - Memverifikasi bahwa model pemenang dari tahap validasi tetap sama (`E5`: `2× judul + deskripsi_diperkaya`, `ngram (1,2)`, `sublinear_tf`, maks. 3/topik) sehingga `models/recommender_model.joblib` tetap utuh tanpa *breaking change*, serta menjalankan ulang `src/evaluate.py`, `src/error_analysis.py`, dan `src/test_model.py` (semuanya lulus, exit code 0).
+  - Menambahkan logbook harian pribadi `docs/logbook/logbook_rachel.md`.
+- **Hasil / bukti:** Kartu K16, K38; berkas `src/evaluate.py`, `results/hasil_evaluasi.csv`, `results/hasil_evaluasi.md`, dan `docs/logbook/logbook_rachel.md` (siap PR ke `main`).
+- **Kendala:** Tidak ada.
+- **Rencana besok:** Menyelesaikan dan mengunggah luaran **L4 Progres 1 (K18)** ke LMS sebelum 23.59 WIB, memantau review Pull Request, serta menyiapkan poin presentasi **CP2 (K19)** dan handoff parameter `?personal=0` ke App Engineer.
+- **Durasi:** 2,5 jam
