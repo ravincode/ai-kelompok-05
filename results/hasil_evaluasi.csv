@@ -1,8 +1,11 @@
-Model,HitRate@5,Precision@5 (Topik),Keberagaman,Coverage (%)
-Baseline Populer,0.025,0.165,4.92,5.8
-TF-IDF Standar (judul + deskripsi_asli),0.225,1.0,1.12,72.5
-"Varian 1: Teks Diperkaya (2x judul, ngram 1-2)",0.225,0.975,1.43,74.2
-Varian 2a: Varian 1 + Recency (base=1.15),0.2,0.96,1.52,73.3
-Varian 2b: Varian 1 + Hybrid Ringan (pop 5%),0.25,0.965,1.48,73.3
-Varian 3a: Varian 1 + Re-ranking (maks 3/topik) [Terbaik],0.225,0.81,2.33,75.0
-Varian 3b: Varian 1 + Re-ranking (maks 2/topik),0.125,0.66,3.05,76.7
+Tahap,Kode,Model,HitRate@5,Precision@5 (Topik),Keberagaman,Coverage (%)
+Validasi,E0,Baseline Populer,0.0,0.21,4.12,6.7
+Validasi,E1,TF-IDF Standar (judul + deskripsi_asli),0.125,1.0,1.18,73.3
+Validasi,E2,"Teks Diperkaya (2x judul, ngram 1-2, sublinear_tf)",0.225,0.93,1.6,75.8
+Validasi,E3,E2 + Recency Weighting (base=1.15),0.25,0.915,1.55,74.2
+Validasi,E4,E2 + Hybrid Popularitas (alpha=0.05),0.175,0.93,1.65,75.0
+Validasi,E5,E2 + Re-ranking Keberagaman (maks 3/topik),0.2,0.79,2.38,74.2
+Validasi,E6,E2 + Re-ranking Keberagaman (maks 2/topik),0.075,0.66,3.05,75.0
+Uji Final,E0,Baseline Populer,0.025,0.165,4.92,5.8
+Uji Final,E1,TF-IDF Standar (judul + deskripsi_asli),0.225,1.0,1.12,72.5
+Uji Final,E5,E2 + Re-ranking Keberagaman (maks 3/topik),0.225,0.81,2.33,75.0
