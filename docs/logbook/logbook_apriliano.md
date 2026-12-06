@@ -38,7 +38,7 @@
 
 ### Jumat, 4 Desember 2026
 - **Dikerjakan:**
-  - Mengunggah L1 (Project Charter), L2 (dokumen desain + repository), dan L3 (Kanban + logbook) ke LMS; memindahkan kartu K04, K05, K06 ke Done.
+  - Menuntaskan L1 (Project Charter), L2 (dokumen desain + repository), dan L3 (Kanban + logbook) di repository dan papan Kanban; memindahkan kartu K04, K05, K06 ke Done.
   - Mengirim stand-up dan daftar tugas mingguan ke grup berdasarkan hasil review repository (K11, K16, K38, K20–K24, K25–K27).
   - Membagikan panduan logbook dan Kanban (PDF) kepada anggota; memantau pembuatan logbook anggota.
   - Memantau pengerjaan K11 oleh Ishawal (hapus data mentah ber-id asli, `.gitignore`, README).
@@ -56,5 +56,17 @@
   - Mulai menyusun slide presentasi progres CP2 (K19).
 - **Hasil / bukti:** Kartu K11, K16, K38 (Done); K19 (In progress); commit Rachel `be6136a` (split validasi) dan `6c22cd2` (logbook Rachel).
 - **Kendala:** Aqsha belum memiliki commit sama sekali; Flask (tenggat 9 Des) belum dimulai sehingga berisiko terlambat.
-- **Rencana besok:** Memeriksa L4 dari Rachel sebelum diunggah; menyelesaikan slide CP2.
+- **Rencana besok:** Memeriksa hasil L4 (Progres 1) dari Rachel di repository; menyelesaikan slide CP2.
+- **Durasi:** 2 jam
+
+### Minggu, 6 Desember 2026
+- **Dikerjakan:**
+  - Memeriksa hasil L4 Progres 1 (K18) dari Rachel di `results/hasil_evaluasi.md`: tabel baseline populer vs TF-IDF dengan 4 metrik pada skema latih–validasi–uji sudah lengkap; memindahkan K11, K16, K18, K38 ke Done.
+  - Menyesuaikan pembagian bab laporan dengan Modul 10 (Abstrak, Bab 1 Pendahuluan, Bab 2 Tinjauan Pustaka, Bab 3 Metodologi, Bab 4 Hasil dan Pembahasan, Bab 5 Etika dan Privasi, Bab 6 Kesimpulan dan Saran): mengganti judul K30–K32, menambah kartu K40 (Bab 5) dan K41 (Bab 6 + Abstrak).
+  - Menemukan nama model tidak konsisten ("Varian 3a" di `analisis_kesalahan.md` vs "E5" di `hasil_evaluasi.md`); membuat kartu K42 dan meminta Rachel menyeragamkannya.
+  - Memperbarui `docs/03_kanban.md` (status per 6 Des) dan menghapus keterangan LMS di logbook PM.
+  - Mengecek logbook anggota: kelima anggota sudah memiliki commit; logbook Aziz dan Aqsha baru berisi entri 30 November.
+- **Hasil / bukti:** Kartu K11, K16, K18, K38 (Done); K19 (In progress); K40, K41, K42 (baru); commit "docs: perbarui status kanban per 6 Des sesuai Modul 10".
+- **Kendala:** Aplikasi Flask (tenggat 9 Des) belum dimulai; logbook Aziz dan Aqsha belum dilengkapi.
+- **Rencana besok:** Presentasi progres CP2; memantau K42 dan dimulainya Flask oleh Aziz.
 - **Durasi:** 2 jam
