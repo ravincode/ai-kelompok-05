@@ -46,7 +46,7 @@ Berkas ini adalah salinan daftar kartu untuk L3 dan dokumentasi; status terkini 
 | K16 | Tambah split validasi; pilih model di validasi, uji sekali di akhir | Rachel | 6 Des | model | Done |
 | K17 | Analisis mahasiswa tanpa hit dan buku tak pernah direkomendasikan | Rachel | 8 Des | model | Done |
 | K18 | Progres 1 (L4): tabel populer vs TF-IDF + 4 metrik | Rachel | 6 Des | luaran | Done |
-| K19 | Slide presentasi progres CP2 (5 menit) | Apriliano | 7 Des | dokumen | In progress |
+| K19 | Slide presentasi progres CP2 (5 menit) | Apriliano | 7 Des | dokumen | Done |
 | K20 | Flask `GET /rekomendasi/<id_mhs>` dengan alasan dan opsi `?personal=0` | Aziz | 9 Des | app | Ready |
 | K21 | Flask `GET /buku/<id_buku>/mirip` dan `GET /cari` | Aziz | 9 Des | app | Ready |
 | K22 | Log SQLite `log_rekomendasi` tanpa judul buku yang dipinjam | Aziz | 9 Des | app | Ready |
