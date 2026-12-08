@@ -70,3 +70,25 @@
 - **Kendala:** Aplikasi Flask (tenggat 9 Des) belum dimulai; logbook Aziz dan Aqsha belum dilengkapi.
 - **Rencana besok:** Presentasi progres CP2; memantau K42 dan dimulainya Flask oleh Aziz.
 - **Durasi:** 2 jam
+
+### Senin, 7 Desember 2026
+- **Dikerjakan:**
+  - Mengikuti pertemuan CP2 di kelas; slide progres 7 halaman sudah disiapkan (dosen hanya meminta satu kelompok untuk presentasi).
+  - Membuat papan Kanban di Trello sesuai arahan dosen: 7 kolom per peran, kartu tugas dari 30 Nov sampai 14 Des; mengundang semua anggota dan dosen.
+  - Menyusun penjelasan intisari tiap peran (PM, DE, ME, IE, QA) dengan bahasa sederhana sesuai permintaan dosen.
+  - Menandai K19 (slide CP2) selesai di `docs/03_kanban.md`.
+- **Hasil / bukti:** Papan Trello "Kelompok 5 Artificial Intelligence"; commit "docs: tandai K19 slide CP2 selesai di kanban".
+- **Kendala:** Aplikasi Flask (tenggat 9 Des) belum dimulai; K42 belum diperbaiki.
+- **Rencana besok:** Melengkapi tanggal kartu Trello, mengintegrasikan GitHub dengan Trello, menulis notulen CP2.
+- **Durasi:** 3 jam
+
+### Selasa, 8 Desember 2026
+- **Dikerjakan:**
+  - Melengkapi papan Trello: tanggal tenggat di setiap kartu, status selesai, warna kolom, dan stiker.
+  - Mengintegrasikan GitHub dengan Trello sesuai arahan dosen: memasang Power-Up GitHub, menghubungkan repository `ai-kelompok-05`, lalu menautkan commit dan pull request sebagai bukti ke setiap kartu yang sudah selesai (setelah dicek isi tiap commit).
+  - Menambahkan komentar penjelasan pada kartu yang perlu konteks (pekerjaan Ishawal yang di-commit lewat akun Rachel, CP2, penamaan varian di PR #1, status K42).
+  - Mengunggah slide CP2 versi PDF ke repository dan menulis notulen CP2.
+- **Hasil / bukti:** Commit "docs: tambah slide progres CP2" (8c09539) dan "docs: notulen CP2 7 Des"; papan Trello dengan lampiran GitHub di kartu yang sudah selesai.
+- **Kendala:** Flask belum ada di repository padahal tenggat besok; K42 belum diperbaiki Rachel; logbook beberapa anggota belum diperbarui.
+- **Rencana besok:** Memastikan Flask selesai (bila perlu dibantu Rachel); menyiapkan uji coba endpoint untuk CP3; mulai laporan Bab 1 Pendahuluan.
+- **Durasi:** 4 jam
