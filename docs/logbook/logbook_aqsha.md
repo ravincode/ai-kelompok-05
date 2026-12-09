@@ -24,7 +24,7 @@
 - **Dikerjakan:** Tidak ada pekerjaan proyek; aplikasi Flask belum tersedia di repository.
 - **Durasi:** 0 jam
 
-- 
+ 
 ### Rabu, 9 Desember 2026
 - **Dikerjakan:**
   - Menyiapkan lingkungan kerja di laptop: memasang Python 3.12, membuat virtual environment, memasang library proyek dan pytest.
