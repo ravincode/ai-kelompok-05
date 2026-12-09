@@ -49,5 +49,5 @@
   - Menambahkan logbook harian pribadi `docs/logbook/logbook_rachel.md`.
 - **Hasil / bukti:** Kartu K16, K38; berkas `src/evaluate.py`, `results/hasil_evaluasi.csv`, `results/hasil_evaluasi.md`, dan `docs/logbook/logbook_rachel.md` (siap PR ke `main`).
 - **Kendala:** Tidak ada.
-- **Rencana besok:** Menyelesaikan dan mengunggah luaran **L4 Progres 1 (K18)** ke LMS sebelum 23.59 WIB, memantau review Pull Request, serta menyiapkan poin presentasi **CP2 (K19)** dan handoff parameter `?personal=0` ke App Engineer.
+- **Rencana besok:** Menyelesaikan luaran **L4 Progres 1 (K18)** di repository sebelum 23.59 WIB, memantau review Pull Request, serta menyiapkan poin presentasi **CP2 (K19)** dan handoff parameter `?personal=0` ke App Engineer.
 - **Durasi:** 2,5 jam

@@ -2,7 +2,7 @@
 src/error_analysis.py — Analisis Kesalahan Model Terbaik (Step 3 Model Engineer)
 Kelompok 5: Sistem Rekomendasi Buku Perpustakaan Informatika
 
-Menganalisis hasil evaluasi leave-one-out model terbaik (Varian 3a):
+Menganalisis hasil evaluasi uji final (profil latih + validasi, buku terakhir sebagai uji) model terbaik (E5):
   1. Mahasiswa tanpa hit (pola riwayat, posisi buku uji, topik di luar favorit).
   2. Buku yang tidak pernah direkomendasikan (distribusi topik, frekuensi pinjam,
      kemiripan rata-rata, dan penyebabnya).
@@ -26,7 +26,7 @@ RESULTS_DIR = BASE_DIR / "results"
 
 
 def bangun_model_terbaik(katalog: pd.DataFrame, riwayat_latih: pd.DataFrame):
-    """Membangun model terbaik terpilih dari Step 2 (Varian 3a)."""
+    """Membangun model terbaik terpilih (E5)."""
     return ContentBasedRecommender(
         kolom_deskripsi="deskripsi_diperkaya",
         bobot_judul=2,
@@ -154,9 +154,9 @@ def analisis_kesalahan():
     irisan_nol_pinjam = sorted(set(tidak_pernah_rek) & tidak_pernah_dipinjam)
 
     lines = [
-        "# Analisis Kesalahan Model Terbaik (Varian 3a) — Kelompok 5",
+        "# Analisis Kesalahan Model Terbaik (E5) — Kelompok 5",
         "",
-        "Model yang dianalisis: **Varian 3a** (`2× judul + deskripsi_diperkaya`, `ngram_range=(1, 2)`, `sublinear_tf=True`, *re-ranking* maks. 3 buku/topik) pada skema *leave-one-out* (40 mahasiswa, 120 buku).",
+        "Model yang dianalisis: **E5** (`2× judul + deskripsi_diperkaya`, `ngram_range=(1, 2)`, `sublinear_tf=True`, *re-ranking* maks. 3 buku/topik) pada skema uji final (profil latih + validasi, buku terakhir sebagai uji) untuk 40 mahasiswa dan 120 buku.",
         "",
         f"- **Mahasiswa mendapat hit:** {hit_count} dari {len(splits)} (`HitRate@5 = {hit_count/len(splits):.3f}`)",
         f"- **Mahasiswa tanpa hit:** {len(df_miss)} dari {len(splits)}",
@@ -244,7 +244,7 @@ def analisis_kesalahan():
     md_path.write_text("\n".join(lines) + "\n", encoding="utf-8")
 
     # Cetak ringkasan ke terminal
-    print("=== Ringkasan Analisis Kesalahan (Model Terbaik: Varian 3a) ===")
+    print("=== Ringkasan Analisis Kesalahan (Model Terbaik: E5) ===")
     print(f"Hit: {hit_count}/{len(splits)} | Tanpa hit: {len(df_miss)}/{len(splits)}")
     print("\nPola penyebab mahasiswa tanpa hit:")
     for pola, cnt in ringkasan_pola.items():

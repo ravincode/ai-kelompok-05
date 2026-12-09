@@ -1,6 +1,6 @@
-# Analisis Kesalahan Model Terbaik (Varian 3a) — Kelompok 5
+# Analisis Kesalahan Model Terbaik (E5) — Kelompok 5
 
-Model yang dianalisis: **Varian 3a** (`2× judul + deskripsi_diperkaya`, `ngram_range=(1, 2)`, `sublinear_tf=True`, *re-ranking* maks. 3 buku/topik) pada skema *leave-one-out* (40 mahasiswa, 120 buku).
+Model yang dianalisis: **E5** (`2× judul + deskripsi_diperkaya`, `ngram_range=(1, 2)`, `sublinear_tf=True`, *re-ranking* maks. 3 buku/topik) pada skema uji final (profil latih + validasi, buku terakhir sebagai uji) untuk 40 mahasiswa dan 120 buku.
 
 - **Mahasiswa mendapat hit:** 9 dari 40 (`HitRate@5 = 0.225`)
 - **Mahasiswa tanpa hit:** 31 dari 40
