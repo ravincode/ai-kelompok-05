@@ -51,3 +51,37 @@
 - **Kendala:** Tidak ada.
 - **Rencana besok:** Menyelesaikan luaran **L4 Progres 1 (K18)** di repository sebelum 23.59 WIB, memantau review Pull Request, serta menyiapkan poin presentasi **CP2 (K19)** dan handoff parameter `?personal=0` ke App Engineer.
 - **Durasi:** 2,5 jam
+
+
+### Minggu, 6 Desember 2026
+- **Dikerjakan:**
+  - Memantau hasil review PM terhadap luaran **L4 Progres 1 (K18)** pada `results/hasil_evaluasi.md` serta pembaruan status kartu **K16, K18, dan K38** menjadi `Done` di `docs/03_kanban.md`.
+  - Menerima catatan perbaikan kartu **K42** dari PM mengenai penyeragaman nama model (`"Varian 3a"` → `"E5"`) di `src/error_analysis.py` dan `results/analisis_kesalahan.md`, serta mencatat pembaruan pembagian bab laporan akhir sesuai Modul 10 (**K31** Bab 3 bersama Ishawal dan **K32** Bab 4).
+- **Hasil / bukti:** Kartu K18 (Done di `docs/03_kanban.md`); catatan tindak lanjut K42.
+- **Kendala:** Belum sempat mengerjakan perbaikan K42 hari ini.
+- **Rencana besok:** Mengikuti pertemuan progres CP2 dan mengerjakan perbaikan K42.
+- **Durasi:** 0,5 jam
+
+### Senin, 7 Desember 2026
+- **Dikerjakan:** Tidak ada kemajuan pengerjaan proyek pada hari ini; tidak masuk kelas dan tidak mengikuti pertemuan CP2.
+- **Hasil / bukti:** —
+- **Kendala:** Izin tidak masuk kelas karena sakit.
+- **Rencana besok:** Istirahat pemulihan dan meninjau notulen hasil CP2 bila kondisi sudah membaik.
+- **Durasi:** 0 jam
+
+### Selasa, 8 Desember 2026
+- **Dikerjakan:** Tidak ada aktivitas kode atau commit pada hari ini; masih dalam masa pemulihan dan berbagi waktu dengan jadwal perkuliahan lain sambil memantau notulen CP2 (`docs/logbook/notulen.md`) serta pembaruan papan Trello di grup kelompok.
+- **Hasil / bukti:** —
+- **Kendala:** Masih pemulihan pasca-sakit dan jadwal perkuliahan lain sehingga pengerjaan K42 tertunda ke hari berikutnya.
+- **Rencana besok:** Menyelesaikan kartu K42, mengecek integrasi model dengan aplikasi Flask dari App Engineer, serta melengkapi logbook harian.
+- **Durasi:** 0 jam
+
+### Rabu, 9 Desember 2026
+- **Dikerjakan:**
+  - Menyelesaikan kartu **K42**: menyeragamkan istilah `"Varian 3a"` → `"E5"` dan `"leave-one-out"` → `"uji final (profil latih + validasi, buku terakhir sebagai uji)"` pada `src/error_analysis.py`, membangkitkan ulang `results/analisis_kesalahan.md` secara otomatis, serta memverifikasi `src/test_model.py` lulus (`exit code 0`).
+  - Melakukan pemeriksaan progres proyek menyeluruh dan mengecek integrasi aplikasi Flask milik App Engineer (`src/app.py`, `templates/index.html`, `static/script.js`) terhadap artefak `models/recommender_model.joblib` (`load_recommender()`, `?personal=0`, *cold start*, dan log SQLite) — seluruhnya aman dan konsisten.
+  - Melengkapi entri logbook harian pribadi (`docs/logbook/logbook_rachel.md`) untuk tanggal 6–9 Desember 2026.
+- **Hasil / bukti:** Kartu K42; commit `1d3049b` (`fix(model): seragamkan istilah E5 dan uji final pada error analysis (K42)`); berkas `src/error_analysis.py`, `results/analisis_kesalahan.md`, dan `docs/logbook/logbook_rachel.md`.
+- **Kendala:** Tidak ada.
+- **Rencana besok:** Menautkan commit K42 dan logbook ke papan Trello, mengikuti demo internal CP3 (10 Des) sambil *standby* dukungan teknis integrasi Flask, serta mulai menyusun draf laporan akhir sesuai pembagian Modul 10 — **Bab 3 Metodologi (K31, bersama Ishawal)** dan **Bab 4 Hasil dan Pembahasan (K32)** menjelang tenggat 11 Desember.
+- **Durasi:** 2 jam
