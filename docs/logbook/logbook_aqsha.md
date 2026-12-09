@@ -13,7 +13,7 @@
 - *Dikerjakan:* Tidak ada pekerjaan proyek; menunggu model dan aplikasi Flask selesai sebelum menyusun skenario uji dan analisis etika.
 - *Durasi:* 0 jam
 
-- ### Senin, 7 Desember 2026
+ ### Senin, 7 Desember 2026
 - *Dikerjakan:* Mengikuti pertemuan CP2 di kelas; menerima arahan dosen tentang papan Trello per peran dan penjelasan intisari tiap peran.
 - *Hasil / bukti:* docs/logbook/notulen.md
 - *Kendala:* Tidak ada.
