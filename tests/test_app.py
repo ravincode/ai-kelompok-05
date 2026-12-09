@@ -14,7 +14,7 @@ class FlaskApiTests(unittest.TestCase):
     def setUpClass(cls):
         # Uji memakai salinan database sementara agar log uji tidak
         # tersimpan ke database/perpustakaan.db milik repository (temuan T2).
-        cls._tmpdir = tempfile.TemporaryDirectory()
+        cls._tmpdir = tempfile.TemporaryDirectory(ignore_cleanup_errors=True)
         cls._db_asli = aplikasi.DB_PATH
         salinan = Path(cls._tmpdir.name) / "perpustakaan_uji.db"
         shutil.copy(cls._db_asli, salinan)
