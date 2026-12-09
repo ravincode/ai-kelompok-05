@@ -33,8 +33,7 @@ Sistem ini mengimplementasikan rekomendasi buku perpustakaan berbasis konten (*C
 
 ## Instalasi Environment
 
-Pastikan **Python 3.8+** sudah terpasang, lalu jalankan perintah berikut dari root proyek:
-
+Pastikan **Python 3.10+** sudah terpasang (diuji dengan Python 3.12), lalu jalankan perintah berikut dari root proyek:
 ```bash
 # Opsional: buat dan aktifkan virtual environment
 python -m venv .venv
