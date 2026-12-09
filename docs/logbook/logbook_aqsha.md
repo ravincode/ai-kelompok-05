@@ -33,6 +33,6 @@
   - Menyusun laporan pengujian (`docs/laporan_uji.md`) berisi hasil 6 skenario dan 5 temuan (T1–T5), lalu melaporkan temuan T1 (mahasiswa baru mendapat 404) ke
     App Engineer.
   **Hasil / bukti:** Commit `8f7ced3` (6 skenario uji) dan `56b41ac` (laporan pengujian); kartu Trello "6 skenario uji aplikasi dengan pytest".
-- **Kendala:** Python belum terpasang di laptop; login `git push` gagal sehingga berkas diunggah lewat website GitHub.
+- **Kendala:** Python belum terpasang di laptop; login `git push` sempat gagal sehingga berkas diunggah lewat website GitHub.
 - **Rencana besok:** Uji ulang setelah perbaikan App Engineer; analisis filter bubble dan bias popularitas; draft model card untuk CP3.
 - **Durasi:** 3 jam
