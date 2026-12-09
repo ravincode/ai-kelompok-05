@@ -3,7 +3,7 @@ src/recommender.py — Model & Layanan Rekomendasi Buku Content-Based
 Kelompok 5: Sistem Rekomendasi Buku Perpustakaan Informatika
 
 Mengikuti pola decoupling Modul 6:
-  1. train_and_save_model() -> melatih TF-IDF terbaik (Varian 3a) dan menyimpan
+  1. train_and_save_model() -> melatih TF-IDF terbaik (E5) dan menyimpan
      artefak ke `models/recommender_model.joblib`.
   2. load_recommender()     -> memuat artefak `.joblib` (tanpa melatih ulang) dan
      menyediakan 3 method siap-JSON untuk Flask:
@@ -397,7 +397,7 @@ class RecommenderService:
 
 def train_and_save_model(model_path: Path | str = DEFAULT_MODEL_PATH) -> Path:
     """
-    Melatih model terbaik (Varian 3a) pada data bersih dan menyimpan artefak
+    Melatih model terbaik (E5) pada data bersih dan menyimpan artefak
     (vectorizer, matriks TF-IDF, metadata katalog, riwayat, konfigurasi) ke `.joblib`.
     """
     katalog = pd.read_csv(KATALOG_PATH)

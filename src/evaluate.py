@@ -130,7 +130,7 @@ def load_data():
 
 def split_leave_one_out(riwayat: pd.DataFrame):
     """
-    Skema leave-one-out untuk tahap Uji Final:
+    Skema uji final (profil latih + validasi, buku terakhir sebagai uji):
     - Profil dibangun dari Latih + Validasi (semua buku kecuali terakhir).
     - Buku dengan urutan terakhir disembunyikan sebagai data uji (`uji`).
     """
