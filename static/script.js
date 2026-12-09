@@ -16,10 +16,11 @@ function renderBooks(books, kind="recommendation"){
         ${book.alasan ? `<div class="reason">${escapeHtml(book.alasan)}</div>`:""}
       </div>
       <div class="book-action">
-        ${book.skor !== undefined ? `<div class="score">Skor ${Number(book.skor).toFixed(3)}</div>`:""}
+        ${book.skor !== undefined ? `<div class="score">Skor ${Number(book.skor).toFixed(3).replace(".", ",")}</div>`:""}
         <button class="similar-btn" data-book="${escapeHtml(book.id_buku)}">Cari yang mirip</button>
       </div>
     </article>`).join("");
+  messageEl.scrollIntoView({behavior:"smooth", block:"start"});
 }
 async function getJson(url){
   const response=await fetch(url);

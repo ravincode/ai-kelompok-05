@@ -1,18 +1,35 @@
 """Uji integrasi endpoint Flask. Jalankan: python -m unittest discover -s tests -v"""
+import shutil
 import sqlite3
+import tempfile
 import unittest
+from pathlib import Path
 
-from src.app import app, init_log_table, DB_PATH
+import src.app as aplikasi
+from src.app import app, init_log_table
 
 
 class FlaskApiTests(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
+        # Uji memakai salinan database sementara agar log uji tidak
+        # tersimpan ke database/perpustakaan.db milik repository (temuan T2).
+        cls._tmpdir = tempfile.TemporaryDirectory()
+        cls._db_asli = aplikasi.DB_PATH
+        salinan = Path(cls._tmpdir.name) / "perpustakaan_uji.db"
+        shutil.copy(cls._db_asli, salinan)
+        aplikasi.DB_PATH = salinan
+
         init_log_table()
-        with sqlite3.connect(DB_PATH) as conn:
+        with sqlite3.connect(aplikasi.DB_PATH) as conn:
             cls.id_mhs = conn.execute(
                 "SELECT id_mhs FROM mahasiswa ORDER BY id_mhs LIMIT 1"
             ).fetchone()[0]
+
+    @classmethod
+    def tearDownClass(cls):
+        aplikasi.DB_PATH = cls._db_asli
+        cls._tmpdir.cleanup()
 
     def setUp(self):
         self.client = app.test_client()

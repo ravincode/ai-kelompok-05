@@ -130,9 +130,17 @@ def rekomendasi(id_mhs):
         personalisasi_aktif = False
 
     try:
-        hasil = get_service().get_recommendations(
-            id_mhs, k=5, personalized=personalisasi_aktif
-        )
+        service = get_service()
+        if id_mhs in service.daftar_mahasiswa:
+            hasil = service.get_recommendations(
+                id_mhs, k=5, personalized=personalisasi_aktif
+            )
+        else:
+            # Mahasiswa baru: terdaftar di database tetapi belum punya riwayat
+            # di artefak model -> rekomendasi cold start (populer dan beragam).
+            hasil = service.get_recommendations(
+                id_mhs, k=5, personalized=personalisasi_aktif, histori_override=[]
+            )
         status = 200 if hasil.get("status") == "ok" else 404
         write_log(
             "/rekomendasi",
