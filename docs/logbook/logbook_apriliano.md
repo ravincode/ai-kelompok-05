@@ -92,3 +92,14 @@
 - **Kendala:** Flask belum ada di repository padahal tenggat besok; K42 belum diperbaiki Rachel; logbook beberapa anggota belum diperbarui.
 - **Rencana besok:** Memastikan Flask selesai (bila perlu dibantu Rachel); menyiapkan uji coba endpoint untuk CP3; mulai laporan Bab 1 Pendahuluan.
 - **Durasi:** 4 jam
+
+### Rabu, 9 Desember 2026
+- **Dikerjakan:**
+  - Mengaudit repository terhadap daftar periksa panduan dan Modul 10, lalu membagi temuan perbaikan ke setiap anggota (cold start, requirements, penamaan E5, gambar hasil, logbook).
+  - Memantau dan memverifikasi perbaikan: Flask dan perbaikan T1–T6 (Aziz), 6 skenario uji dan laporan uji (Aqsha), penyeragaman istilah E5 (Rachel).
+  - Memperbarui papan Trello: lampiran commit dan status kartu App, QA, dan Model Engineer.
+  - Memperbaiki dokumen: versi Python minimal di README, catatan perpindahan Kanban ke Trello, catatan skema validasi di dokumen desain.
+- **Hasil / bukti:** Commit perbaikan README, `docs/03_kanban.md`, dan `docs/02_dokumen_desain.md`; papan Trello.
+- **Kendala:** Analisis filter bubble dan model card (Aqsha) belum masuk menjelang CP3; logbook Ishawal belum diperbarui sejak 4 Des.
+- **Rencana besok:** CP3 demo internal: menjadi penguji aplikasi dan mencatat bug; mulai laporan Bab 1 Pendahuluan.
+- **Durasi:** 3 jam
