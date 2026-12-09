@@ -1,6 +1,6 @@
 # Papan Kanban — Kelompok 5
 
-Papan aktif: **GitHub Projects** → *Kanban Kelompok 5* (https://github.com/users/ravincode/projects/2/views/1), tertaut ke repository `ai-kelompok-05`.
+> **Per 7 Desember 2026, papan Kanban utama pindah ke Trello** sesuai arahan dosen, dan kartu Trello ditautkan ke commit/pull request repository ini. Berkas ini dan papan GitHub Projects (https://github.com/users/ravincode/projects/2/views/1) disimpan sebagai arsip status sampai 7 Desember.
 Kolom papan memakai nama bawaan template GitHub: Backlog, Ready (= To Do), In progress, In review, Done.
 Berkas ini adalah salinan daftar kartu untuk L3 dan dokumentasi; status terkini selalu mengacu ke papan.
 
