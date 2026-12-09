@@ -88,7 +88,7 @@ Riwayat setiap mahasiswa diurutkan berdasarkan `urutan`.
 
 Popularitas dihitung hanya dari data latih agar tidak ada kebocoran (data leakage) dari buku uji.
 
-> **Catatan perbaikan.** Hasil di `results/hasil_evaluasi.md` per 3 Desember memilih model terbaik langsung dari skor data uji. Sesuai panduan bagian 10 ("target diukur pada data uji yang dipakai satu kali di akhir"), Model Engineer akan menambahkan split validasi di atas sebelum L4 (6 Des). Tabel lama tetap disimpan sebagai riwayat eksperimen.
+> **Catatan perbaikan (selesai 5 Des).** Versi awal `results/hasil_evaluasi.md` (3 Des) memilih model terbaik langsung dari skor data uji. Sesuai panduan bagian 10, skema latih–validasi–uji di atas sudah diterapkan oleh Model Engineer melalui PR #3 (K16): model final E5 dipilih di data validasi, dan data uji dipakai satu kali di akhir.
 
 ### 5.2 Metrik
 
