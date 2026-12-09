@@ -10,9 +10,19 @@
 - **Dikerjakan** Tidak ada pekerjaan proyek; menunggu data dan model selesai sebelum mulai flask
 - **Durasi** 0 jam
 
-### 9 Desember 2026
-- **Dikerjakan** Mengimplementasikan bagian APP Integration pada proyek sistem rekomendasi buku, meliputi pembuatan backend menggunakan Flask, API rekomendasi buku berdasarkan ID mahasiswa, API rekomendasi buku serupa, fitur pencarian buku, antarmuka website menggunakan HTML, CSS, dan JavaScript, serta pencatatan aktivitas rekomendasi menggunakan SQLite. Menambahkan endpoint health check, pengujian integrasi, dan memperbarui dokumentasi README. Selanjutnya menjalankan aplikasi Flask dan melakukan pengecekan fungsi program. Menyiapkan perubahan program untuk diunggah ke GitHub menggunakan Git.
-Membuat file run.bat untuk mempermudah proses menjalankan aplikasi rekomendasi buku berbasis Flask. File ini dibuat agar proses menjalankan aplikasi dapat dilakukan secara otomatis tanpa harus mengetik perintah satu per satu di PowerShell. Di dalamnya terdapat perintah untuk memeriksa virtual environment, menginstal library dari requirements.txt, menjalankan aplikasi Flask, dan membuka browser secara otomatis.
-- **Hasil/Bukti** Backend dan frontend berhasil dijalankan. Fitur rekomendasi, pencarian buku, dan rekomendasi buku serupa telah dibuat. Seluruh perubahan file telah ditambahkan menggunakan perintah git add ..
-- **Kendala** Mengalami kendala saat mengaktifkan virtual environment karena kebijakan eksekusi PowerShell memblokir script. Kendala berhasil diatasi dengan mengubah Execution Policy untuk sesi PowerShell yang sedang digunakan.
-- **Durasi** 2 jam
+### Rabu, 9 Desember 2026
+- **Dikerjakan:**
+  - Membangun aplikasi Flask: endpoint `/rekomendasi/<id_mhs>` (dengan alasan "Karena Anda meminjam …" dan opsi `?personal=0`), `/buku/<id_buku>/mirip`, `/cari`, `/health`, penanganan error 404, serta pencatatan log ke SQLite tanpa judul buku.
+  - Membuat antarmuka web (HTML, CSS, JavaScript) dan uji integrasi awal `tests/test_app.py`.
+  - Membuat `run.bat` agar aplikasi dapat dijalankan otomatis (membuat virtual environment, memasang library, menjalankan Flask, membuka browser).
+  - Memperbaiki temuan hasil uji QA (`docs/laporan_uji.md`):
+    - T1: mahasiswa baru yang belum punya riwayat kini mendapat rekomendasi cold start, bukan 404.
+    - T2: uji memakai salinan database sementara; baris log uji di database dibersihkan.
+    - T3: halaman otomatis bergulir ke hasil rekomendasi.
+    - T4: skor ditampilkan dengan desimal koma.
+    - T5: versi library dikunci di `requirements.txt` (termasuk pytest dan matplotlib).
+    - T6: error pembersihan folder sementara saat uji di Windows.
+- **Hasil / bukti:** Commit `c802506` (Flask dan antarmuka), `77acd5e` (run.bat), `b27e9ce` (T1–T4), `834d39b` (T6), `40e1b2d` (T5). Seluruh uji lulus.
+- **Kendala:** Aktivasi virtual environment diblokir kebijakan eksekusi PowerShell (diatasi dengan mengubah Execution Policy); `git push` sempat ditolak karena ada commit baru dari anggota lain (diatasi dengan `git pull --rebase`).
+- **Rencana besok:** Demo aplikasi pada CP3 (kasus normal, personalisasi dimatikan, id tidak valid); mulai menyiapkan video demo.
+- **Durasi:** 4 jam
