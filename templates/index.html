@@ -1,54 +1,67 @@
 <!doctype html>
 <html lang="id">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>BookRec | Perpustakaan Informatika</title>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7f8fc">
+  <title>BookRec — Temukan bacaan berikutnya</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
 </head>
 <body>
   <header class="topbar">
-    <a class="brand" href="/"><span class="brand-icon">B</span><span>BookRec <small>INFORMATIKA</small></span></a>
-    <span class="top-note">Sistem Rekomendasi Buku</span>
+    <a class="brand" href="#beranda" aria-label="BookRec beranda"><span class="brand-icon">B</span><span>Book<span class="brand-accent">Rec</span><small>INFORMATIKA LIBRARY</small></span></a>
+    <nav class="main-nav" aria-label="Navigasi utama">
+      <a class="nav-link active" href="#beranda">Beranda</a><a class="nav-link" href="#jelajahi">Jelajahi buku</a><a class="nav-link" href="#rekomendasi">Rekomendasi saya</a>
+    </nav>
+    <a class="profile-link" href="#rekomendasi"><span class="profile-avatar">M</span><span>Mahasiswa</span></a>
+    <button class="menu-toggle" id="menu-toggle" aria-label="Buka menu" aria-expanded="false">☰</button>
   </header>
 
-  <main class="container">
-    <section class="hero">
-      <div class="eyebrow">PERPUSTAKAAN INFORMATIKA</div>
-      <h1>Temukan bacaan<br><span>yang tepat untukmu.</span></h1>
-      <p>Dapatkan rekomendasi buku berdasarkan riwayat peminjaman atau temukan buku lain yang memiliki topik serupa.</p>
-    </section>
-
-    <section class="panel">
-      <div class="section-heading">
-        <div><span class="step">01</span><h2>Rekomendasi personal</h2></div>
-        <p>Masukkan ID mahasiswa pseudonim yang terdaftar.</p>
+  <main>
+    <section class="hero" id="beranda">
+      <div class="hero-copy"><div class="eyebrow"><span class="eyebrow-dot"></span> PERPUSTAKAAN INFORMATIKA</div>
+        <h1>Temukan bacaan<br><span>yang tepat untukmu.</span></h1>
+        <p>Jelajahi koleksi Informatika dan temukan buku pilihan berdasarkan minat serta riwayat peminjamanmu.</p>
+        <form id="hero-search-form" class="hero-search"><span class="search-icon">⌕</span><label class="sr-only" for="hero-query">Cari buku</label><input id="hero-query" placeholder="Cari judul, topik, atau kata kunci..." autocomplete="off"><button type="submit">Cari buku <span>→</span></button></form>
+        <div class="hero-note"><span>✦</span> Rekomendasi cerdas dengan TF-IDF &amp; cosine similarity</div>
       </div>
-      <form id="recommend-form" class="search-row">
-        <label class="sr-only" for="student-id">ID mahasiswa</label>
-        <input id="student-id" name="id_mhs" placeholder="Contoh: MHS-12345678" required>
-        <button type="submit">Cari rekomendasi <span>→</span></button>
-      </form>
-      <label class="toggle-line"><input type="checkbox" id="non-personal"> Matikan personalisasi (rekomendasi populer dan beragam)</label>
+      <div class="hero-art" aria-hidden="true"><div class="art-orbit orbit-one"></div><div class="art-orbit orbit-two"></div><div class="art-book book-back"><i></i></div><div class="art-book book-front"><span>THE<br>FUTURE OF<br><b>COMPUTING</b></span><small>INFORMATICS SERIES</small></div><div class="art-spark spark-one">✦</div><div class="art-spark spark-two">✳</div><div class="art-pill">READ · LEARN · GROW</div></div>
     </section>
 
-    <section class="panel">
-      <div class="section-heading">
-        <div><span class="step">02</span><h2>Cari buku di katalog</h2></div>
-        <p>Cari berdasarkan judul, ID, topik, atau deskripsi.</p>
+    <section class="stats-strip" aria-label="Informasi koleksi"><div class="stat"><strong>120+</strong><span>Koleksi buku</span></div><div class="stat-divider"></div><div class="stat"><strong>8</strong><span>Bidang Informatika</span></div><div class="stat-divider"></div><div class="stat"><strong>AI</strong><span>Rekomendasi personal</span></div><div class="stat-caption">Koleksi simulasi untuk proyek Kelompok 5</div></section>
+
+    <section class="content-section" id="jelajahi">
+      <div class="section-top"><div><div class="eyebrow">PILIH SESUAI MINAT</div><h2>Jelajahi koleksi buku</h2><p>Mulai dari topik yang sedang ingin kamu pelajari.</p></div><button class="text-button" id="show-all">Lihat semua buku <span>→</span></button></div>
+      <div class="category-list" id="category-list">
+        <button class="category-chip selected" data-query="">✧ <span>Semua topik</span></button>
+        <button class="category-chip" data-query="kecerdasan buatan">◈ <span>Kecerdasan Buatan</span></button>
+        <button class="category-chip" data-query="basis data">▦ <span>Basis Data</span></button>
+        <button class="category-chip" data-query="jaringan komputer">⌘ <span>Jaringan Komputer</span></button>
+        <button class="category-chip" data-query="pemrograman web">⌁ <span>Pemrograman Web</span></button>
+        <button class="category-chip" data-query="keamanan siber">◇ <span>Keamanan Siber</span></button>
+        <button class="category-chip" data-query="rekayasa perangkat lunak">⌘ <span>RPL</span></button>
+        <button class="category-chip" data-query="grafika multimedia">▧ <span>Grafika Multimedia</span></button>
+        <button class="category-chip" data-query="matematika komputasi">∑ <span>Matematika Komputasi</span></button>
       </div>
-      <form id="search-form" class="search-row">
-        <label class="sr-only" for="book-query">Kata kunci buku</label>
-        <input id="book-query" name="q" placeholder="Misalnya: kecerdasan buatan" required>
-        <button type="submit">Cari buku <span>→</span></button>
-      </form>
+      <div class="catalog-toolbar"><div><h3 id="catalog-title">Pilihan untuk dijelajahi</h3><span id="catalog-count">Memuat koleksi...</span></div><form id="catalog-search-form" class="mini-search"><label class="sr-only" for="book-query">Cari katalog</label><input id="book-query" placeholder="Cari buku..."><button aria-label="Cari">⌕</button></form></div>
+      <div id="catalog-results" class="book-grid" aria-live="polite"></div>
     </section>
 
-    <section id="message" class="message" aria-live="polite"></section>
-    <section id="results" class="results" aria-live="polite"></section>
+    <section class="recommend-section" id="rekomendasi">
+      <div class="recommend-intro"><div class="eyebrow light-eyebrow">DIBUAT UNTUKMU</div><h2>Bacaan berikutnya<br>dimulai dari sini.</h2><p>Masukkan ID mahasiswa untuk melihat lima rekomendasi buku yang dipilih berdasarkan riwayat peminjamanmu.</p><div class="recommend-decoration">✳</div></div>
+      <div class="recommend-box"><div class="recommend-box-head"><span class="ai-icon">✦</span><div><strong>Rekomendasi personal</strong><small>Didukung sistem rekomendasi AI</small></div></div>
+        <form id="recommend-form"><label for="student-id">ID mahasiswa</label><div class="input-with-button"><input id="student-id" name="id_mhs" placeholder="Contoh: MHS-06379389" required autocomplete="off"><button type="submit">Temukan buku <span>→</span></button></div><label class="toggle-line"><input type="checkbox" id="non-personal"><span class="fake-check"></span><span>Gunakan rekomendasi populer (non-personal)</span></label></form>
+        <div class="privacy-note">♧ Riwayat peminjaman bersifat pribadi dan tidak ditampilkan kepada pengguna lain.</div>
+      </div>
+    </section>
+
+    <section class="output-section" id="output-section" aria-live="polite"><div id="message" class="status-message" role="status"></div><div id="results" class="book-grid"></div></section>
+    <section class="bottom-note"><div class="bottom-icon">✦</div><div><strong>Temukan lebih dari sekadar buku.</strong><p>Perluas wawasanmu dengan rekomendasi yang relevan dan tetap beragam.</p></div><a href="#jelajahi">Jelajahi koleksi <span>→</span></a></section>
   </main>
+  <footer><a class="footer-brand" href="#beranda">BookRec</a><span>Proyek Artificial Intelligence · Kelompok 5 · S1 Informatika UNP</span><a href="#beranda">Kembali ke atas ↑</a></footer>
 
-  <footer>Proyek Artificial Intelligence · Kelompok 5 · S1 Informatika UNP</footer>
+  <div class="modal-backdrop" id="book-modal" hidden><section class="book-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title"><button class="modal-close" id="modal-close" aria-label="Tutup">×</button><div id="modal-content"></div></section></div>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
   <script src="{{ url_for('static', filename='script.js') }}"></script>
-</body>
-</html>
+</body></html>

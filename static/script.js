@@ -1,53 +1,29 @@
-const resultsEl = document.getElementById("results");
-const messageEl = document.getElementById("message");
-
-function showMessage(text, error=false){messageEl.textContent=text;messageEl.style.color=error?"#b42318":"";}
-function escapeHtml(value){
-  return String(value ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
-}
-function renderBooks(books, kind="recommendation"){
-  if(!books || books.length===0){resultsEl.innerHTML='<div class="empty">Tidak ada buku yang ditemukan.</div>';return;}
-  resultsEl.innerHTML=books.map(book=>`
-    <article class="result-card">
-      <div class="book-info">
-        <div class="book-id">${escapeHtml(book.id_buku)}</div>
-        <div class="book-title">${escapeHtml(book.judul)}</div>
-        <div class="book-meta">${escapeHtml(book.topik)}${book.level ? " · "+escapeHtml(book.level):""}</div>
-        ${book.alasan ? `<div class="reason">${escapeHtml(book.alasan)}</div>`:""}
-      </div>
-      <div class="book-action">
-        ${book.skor !== undefined ? `<div class="score">Skor ${Number(book.skor).toFixed(3).replace(".", ",")}</div>`:""}
-        <button class="similar-btn" data-book="${escapeHtml(book.id_buku)}">Cari yang mirip</button>
-      </div>
-    </article>`).join("");
-  messageEl.scrollIntoView({behavior:"smooth", block:"start"});
-}
-async function getJson(url){
-  const response=await fetch(url);
-  const data=await response.json();
-  if(!response.ok) throw new Error(data.error || "Permintaan tidak berhasil.");
-  return data;
-}
-document.getElementById("recommend-form").addEventListener("submit",async event=>{
-  event.preventDefault(); const id=document.getElementById("student-id").value.trim();
-  const nonPersonal=document.getElementById("non-personal").checked;
-  showMessage("Sedang mengambil rekomendasi..."); resultsEl.innerHTML="";
-  try{
-    const data=await getJson(`/rekomendasi/${encodeURIComponent(id)}${nonPersonal?"?personal=0":""}`);
-    const label=data.mode==="personal"?"Rekomendasi personal":data.mode==="cold_start"?"Mode pengguna baru":"Mode non-personal";
-    showMessage(`${label} · ${data.jumlah_hasil} buku · ${data.latensi_ms ?? "-"} ms`);
-    renderBooks(data.rekomendasi);
-  }catch(error){showMessage(error.message,true);resultsEl.innerHTML='<div class="empty">Periksa kembali ID mahasiswa yang dimasukkan.</div>';}
-});
-document.getElementById("search-form").addEventListener("submit",async event=>{
-  event.preventDefault(); const q=document.getElementById("book-query").value.trim();
-  showMessage("Mencari katalog..."); resultsEl.innerHTML="";
-  try{const data=await getJson(`/cari?q=${encodeURIComponent(q)}`);showMessage(`${data.jumlah_hasil} buku ditemukan`);renderBooks(data.hasil,"search");}
-  catch(error){showMessage(error.message,true);}
-});
-resultsEl.addEventListener("click",async event=>{
-  const button=event.target.closest("[data-book]"); if(!button)return;
-  const id=button.dataset.book;showMessage(`Mencari buku yang mirip dengan ${id}...`);
-  try{const data=await getJson(`/buku/${encodeURIComponent(id)}/mirip`);showMessage(`Buku yang mirip dengan ${data.judul}`);renderBooks(data.buku_serupa,"similar");}
-  catch(error){showMessage(error.message,true);}
-});
+const $ = (selector, root=document) => root.querySelector(selector);
+const resultsEl = $('#results'), messageEl = $('#message'), catalogEl = $('#catalog-results');
+let toastTimer;
+function escapeHtml(value){return String(value??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));}
+function notify(text){const el=$('#toast');el.textContent=text;el.classList.add('show');clearTimeout(toastTimer);toastTimer=setTimeout(()=>el.classList.remove('show'),2600);}
+function coverClass(book){let n=0;for(const c of String(book.id_buku||book.topik||'B001'))n=(n+c.charCodeAt(0))%8;return `cover-${n+1}`;}
+function coverMarkup(book){return `<div class="book-cover ${coverClass(book)}"><span class="cover-title">${escapeHtml(book.topik||'INFORMATIKA').toUpperCase()}</span><span class="cover-sub">BOOKREC · ${escapeHtml(book.id_buku||'BOOK')}</span></div>`;}
+function bookCard(book, recommendation=false){return `<article class="book-card"><div class="cover-wrap"><span class="cover-id">${escapeHtml(book.id_buku)}</span>${coverMarkup(book)}</div><div class="card-body"><div class="book-topic">${escapeHtml(book.topik||'Koleksi Informatika')}</div><div class="book-name">${escapeHtml(book.judul)}</div><div class="book-level">${escapeHtml(book.level||'Buku referensi')}</div>${recommendation&&book.alasan?`<div class="reason-text">✦ ${escapeHtml(book.alasan)}</div>`:''}<div class="card-actions"><button class="primary-card" data-detail="${escapeHtml(book.id_buku)}">Detail buku</button><button data-similar="${escapeHtml(book.id_buku)}">Buku mirip</button></div></div></article>`;}
+async function getJson(url){const response=await fetch(url);let data={};try{data=await response.json()}catch{}if(!response.ok)throw new Error(data.error||'Permintaan tidak berhasil.');return data;}
+function renderCatalog(books,title='Hasil pencarian',count=null){$('#catalog-title').textContent=title;$('#catalog-count').textContent=count??`${books.length} buku ditampilkan`;catalogEl.innerHTML=books.length?books.map(b=>bookCard(b)).join(''):'<div class="empty-state">Tidak ada buku yang cocok. Coba kata kunci lain.</div>';}
+async function searchCatalog(query='',title='Pilihan untuk dijelajahi'){catalogEl.innerHTML='<div class="loading-state">Sedang memuat koleksi buku...</div>';try{const data=await getJson(`/cari?q=${encodeURIComponent(query)}`);renderCatalog(data.hasil||[],title,`${data.jumlah_hasil} buku ditemukan`);}catch(e){catalogEl.innerHTML=`<div class="empty-state">${escapeHtml(e.message)}</div>`;$('#catalog-count').textContent='Katalog tidak dapat dimuat';}}
+function renderRecommendations(books){resultsEl.innerHTML=books?.length?books.map(b=>bookCard(b,true)).join(''):'<div class="empty-state">Belum ada rekomendasi untuk ditampilkan.</div>';}
+function showStatus(text,error=false){messageEl.textContent=text;messageEl.style.color=error?'#b54747':'';}
+function showOutput(){ $('#output-section').scrollIntoView({behavior:'smooth',block:'start'}); }
+async function runSearch(query){$('#book-query').value=query;$('#hero-query').value=query;document.querySelectorAll('.category-chip').forEach(b=>b.classList.toggle('selected',b.dataset.query===query));await searchCatalog(query,query?`Hasil: ${query}`:'Semua koleksi buku');$('#jelajahi').scrollIntoView({behavior:'smooth'});}
+async function showDetails(id){const modal=$('#book-modal'),content=$('#modal-content');modal.hidden=false;content.innerHTML='<div class="loading-state">Memuat detail buku...</div>';try{const data=await getJson(`/cari?q=${encodeURIComponent(id)}`);const book=(data.hasil||[]).find(b=>b.id_buku===id);if(!book)throw new Error('Detail buku tidak ditemukan.');content.innerHTML=`<div class="modal-layout"><div class="modal-cover">${coverMarkup(book)}</div><div><div class="modal-meta">${escapeHtml(book.id_buku)} · ${escapeHtml(book.level||'Koleksi')}</div><h2 class="modal-title" id="modal-title">${escapeHtml(book.judul)}</h2><div class="book-topic">${escapeHtml(book.topik)}</div><p class="modal-description">${escapeHtml(book.deskripsi||'Deskripsi buku belum tersedia.')}</p><div class="modal-buttons"><button data-modal-similar="${escapeHtml(book.id_buku)}">Temukan buku serupa →</button><button class="secondary" id="modal-dismiss">Tutup</button></div></div></div>`;}catch(e){content.innerHTML=`<div class="empty-state">${escapeHtml(e.message)}</div>`;}}
+function closeModal(){$('#book-modal').hidden=true;}
+async function showSimilar(id){closeModal();showStatus(`Mencari buku yang mirip dengan ${id}...`);resultsEl.innerHTML='';showOutput();try{const data=await getJson(`/buku/${encodeURIComponent(id)}/mirip`);showStatus(`${data.jumlah_hasil} buku yang mirip dengan “${data.judul}”`);renderRecommendations(data.buku_serupa);}catch(e){showStatus(e.message,true);renderRecommendations([]);}}
+$('#hero-search-form').addEventListener('submit',e=>{e.preventDefault();runSearch($('#hero-query').value.trim());});
+$('#catalog-search-form').addEventListener('submit',e=>{e.preventDefault();runSearch($('#book-query').value.trim());});
+$('#show-all').addEventListener('click',()=>runSearch(''));
+$('#category-list').addEventListener('click',e=>{const button=e.target.closest('[data-query]');if(button)runSearch(button.dataset.query);});
+$('#recommend-form').addEventListener('submit',async e=>{e.preventDefault();const id=$('#student-id').value.trim();if(!id){notify('Masukkan ID mahasiswa terlebih dahulu.');return;}const nonPersonal=$('#non-personal').checked;showStatus('Sedang menyusun rekomendasi buku...');resultsEl.innerHTML='<div class="loading-state">AI sedang mencocokkan koleksi dengan preferensimu...</div>';showOutput();try{const data=await getJson(`/rekomendasi/${encodeURIComponent(id)}${nonPersonal?'?personal=0':''}`);const label=data.mode==='personal'?'Rekomendasi personal':data.mode==='cold_start'?'Rekomendasi pengguna baru':'Rekomendasi populer dan beragam';showStatus(`${label} · ${data.jumlah_hasil} buku${data.latensi_ms!==undefined?` · ${data.latensi_ms} ms`:''}`);renderRecommendations(data.rekomendasi);}catch(e){showStatus(e.message,true);resultsEl.innerHTML='<div class="empty-state">Periksa kembali ID mahasiswa. Gunakan ID yang terdaftar pada data proyek.</div>';}});
+for(const container of [catalogEl,resultsEl])container.addEventListener('click',e=>{const detail=e.target.closest('[data-detail]'),similar=e.target.closest('[data-similar]');if(detail)showDetails(detail.dataset.detail);if(similar)showSimilar(similar.dataset.similar);});
+$('#modal-close').addEventListener('click',closeModal);$('#book-modal').addEventListener('click',e=>{if(e.target.id==='book-modal')closeModal();if(e.target.id==='modal-dismiss')closeModal();if(e.target.closest('[data-modal-similar]'))showSimilar(e.target.closest('[data-modal-similar]').dataset.modalSimilar);});
+document.addEventListener('keydown',e=>{if(e.key==='Escape')closeModal();});
+$('#menu-toggle').addEventListener('click',()=>{const nav=$('.main-nav'),open=nav.classList.toggle('open');$('#menu-toggle').setAttribute('aria-expanded',String(open));});
+document.querySelectorAll('.nav-link').forEach(a=>a.addEventListener('click',()=>{$('.main-nav').classList.remove('open');$('#menu-toggle').setAttribute('aria-expanded','false');document.querySelectorAll('.nav-link').forEach(n=>n.classList.toggle('active',n===a));}));
+searchCatalog('','Pilihan untuk dijelajahi');
