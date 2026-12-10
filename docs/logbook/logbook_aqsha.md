@@ -36,3 +36,15 @@
 - **Kendala:** Python belum terpasang di laptop; login `git push` sempat gagal sehingga berkas diunggah lewat website GitHub.
 - **Rencana besok:** Uji ulang setelah perbaikan App Engineer; analisis filter bubble dan bias popularitas; draft model card untuk CP3.
 - **Durasi:** 3 jam
+
+
+### Kamis, 10 Desember 2026
+- **Dikerjakan:**
+  - Menjalankan analisis filter bubble dan bias popularitas (`src/analisis_etika.py`) pada tahap uji final untuk model E0, E1, dan E5: keberagaman topik, porsi topik favorit, coverage katalog, Gini paparan buku, paparan ke buku populer dan ekor panjang, serta 3 gambar.
+  - Hasil utama: tanpa re-ranking (E1), 87,5% mahasiswa hanya menerima satu topik; pada E5 menjadi 0,0% dengan 81,0% rekomendasi tetap di topik favorit. Baseline populer hanya memakai 5,8% katalog (Gini 0,953), sedangkan E5 memakai 75,0% (Gini 0,488).
+  - Menyusun draft model card model final E5 (`reports/model_card.md`): detail model, penggunaan, data, metrik, analisis etika, privasi, pengujian, dan keterbatasan.
+  - Menemukan risiko privasi baru saat memeriksa log aplikasi: id yang tidak terdaftar (misalnya NIM asli) ikut tersimpan di `log_rekomendasi`; dilaporkan ke App Engineer.
+ **Hasil / bukti:** Commit `e8a6586` (skrip analisis), `06d03ba` (hasil analisis dan gambar), `4cccbe3` (model card); kartu Trello "Analisis filter bubble dan bias popularitas; draft model card (L5)".
+- **Kendala:** Tidak ada.
+- **Rencana besok:** Uji coba aplikasi oleh 5 pengguna; memperbarui laporan uji (T1–T12); menulis Bab 5 Etika dan Privasi.
+- **Durasi:** 3 jam
