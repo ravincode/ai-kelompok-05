@@ -1,0 +1,4 @@
+Kode,Model,Rata-rata topik per 5 rekomendasi,Mahasiswa dengan 1 topik saja (%),Rekomendasi di topik favorit (%),Mahasiswa dengan 5/5 di topik favorit (%),Coverage katalog (%),Gini paparan buku,Paparan ke 20% buku terpopuler (%),Paparan ke buku ekor panjang (%)
+E0,E0 Populer,4.92,0.0,16.5,0.0,5.8,0.953,100.0,0.0
+E1,E1 TF-IDF standar,1.12,87.5,100.0,100.0,72.5,0.494,24.5,40.0
+E5,E5 Final (re-ranking),2.33,0.0,81.0,40.0,75.0,0.488,30.0,36.0
