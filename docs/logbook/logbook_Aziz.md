@@ -26,3 +26,43 @@
 - **Kendala:** Aktivasi virtual environment diblokir kebijakan eksekusi PowerShell (diatasi dengan mengubah Execution Policy); `git push` sempat ditolak karena ada commit baru dari anggota lain (diatasi dengan `git pull --rebase`).
 - **Rencana besok:** Demo aplikasi pada CP3 (kasus normal, personalisasi dimatikan, id tidak valid); mulai menyiapkan video demo.
 - **Durasi:** 4 jam
+
+- ### Kamis, 10 Desember 2026
+
+- **Dikerjakan:**
+  - Memperbarui tampilan antarmuka website sistem rekomendasi buku perpustakaan dengan konsep desain modern menggunakan nama **BookRec – Informatics Library**.
+  - Memperbarui tampilan frontend menggunakan HTML, CSS, dan JavaScript, meliputi:
+    - Mendesain ulang halaman beranda dengan hero section, kolom pencarian, navigasi, dan informasi koleksi buku.
+    - Membuat tampilan katalog buku dalam bentuk card yang lebih menarik dan terstruktur.
+    - Menambahkan tampilan kategori buku berdasarkan topik Informatika.
+    - Memperbarui halaman rekomendasi buku personal berdasarkan ID mahasiswa.
+    - Membuat tampilan detail buku untuk menampilkan informasi dan deskripsi buku.
+    - Menambahkan tampilan rekomendasi buku serupa.
+  - Memperbaiki interaksi dan fungsi antarmuka website:
+    - Navigasi antarbagian halaman.
+    - Pencarian buku berdasarkan judul.
+    - Filter buku berdasarkan kategori.
+    - Tombol untuk menampilkan seluruh koleksi buku.
+    - Tombol untuk menampilkan detail buku.
+    - Tombol untuk mencari 5 buku serupa.
+    - Form untuk meminta rekomendasi berdasarkan ID mahasiswa.
+    - Opsi mengaktifkan dan menonaktifkan personalisasi rekomendasi.
+    - Navigasi responsif untuk perangkat mobile.
+    - Menambahkan fungsi menutup dialog detail buku melalui tombol tutup, klik di luar dialog, dan tombol Escape.
+  - Menyesuaikan JavaScript frontend agar dapat berinteraksi dengan endpoint API Flask yang telah tersedia.
+  - Membuat dokumentasi penggunaan tampilan website pada file `PANDUAN_TAMPILAN_WEB.md`.
+  - Mempertahankan backend Flask, algoritma TF-IDF dan Cosine Similarity, database SQLite, data buku, serta model rekomendasi yang sudah ada.
+  - Membuat ZIP terpisah bernama `BookRec_UI_Updated.zip` agar pembaruan tampilan dapat diterapkan tanpa mengganti repository asli.
+
+- **Hasil / bukti:**
+  - Menghasilkan versi terbaru tampilan website BookRec dengan desain yang lebih modern dan responsif.
+  - Tiga file frontend diperbarui: `templates/index.html`, `static/style.css`, dan `static/script.js`.
+  - Dokumentasi penggunaan website tersedia pada `PANDUAN_TAMPILAN_WEB.md`.
+  - ZIP pembaruan UI tersedia secara terpisah dari repository asli.
+  - Pemeriksaan sintaks JavaScript dan Python berhasil dilakukan. Pengujian browser menyeluruh belum dilakukan.
+
+- **Kendala:**
+  - Perlu memastikan seluruh interaksi frontend berjalan sesuai dengan respons API Flask dan data dari database asli.
+  - Pengujian setiap tombol dan alur penggunaan website secara langsung di browser masih perlu dilakukan.
+
+- **Durasi:** 1 jam.
