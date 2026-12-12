@@ -48,3 +48,25 @@
 - **Kendala:** Tidak ada.
 - **Rencana besok:** Uji coba aplikasi oleh 5 pengguna; memperbarui laporan uji (T1–T12); menulis Bab 5 Etika dan Privasi.
 - **Durasi:** 3 jam
+
+
+
+### Jumat, 11 Desember 2026
+- **Dikerjakan:**
+  - Menyusun panduan dan formulir uji coba pengguna (`docs/formulir_uji_pengguna.md`): tujuan, pernyataan persetujuan, 5 tugas untuk pengguna, dan 16 pertanyaan formulir.
+  - Membuat Google Form "Uji Coba Pengguna BookRec – Kelompok 5" tanpa mengumpulkan nama, NIM, kontak, maupun alamat email peserta.
+- **Hasil / bukti:** Commit `3eabd91` (formulir dan panduan uji coba pengguna); kartu Trello "Uji coba oleh 5 pengguna + formulir umpan balik".
+- **Kendala:** Perlu mencari 5 peserta di luar Kelompok 5.
+- **Rencana besok:** Menjalankan uji coba dengan 5 pengguna dan merangkum hasilnya.
+- **Durasi:** 2 jam
+
+### Sabtu, 12 Desember 2026
+- **Dikerjakan:**
+  - Mengumpulkan 5 peserta uji coba; sesi dijalankan oleh Ketua/PM dengan aplikasi di laptopnya, peserta mengisi Google Form.
+  - Merangkum jawaban Google Form menjadi laporan hasil uji coba pengguna (`docs/hasil_uji_pengguna.md`): 23 dari 25 percobaan tugas (92%) berhasil tanpa bantuan, rata-rata penilaian 4,46 dari 5, skor tertinggi pada keberagaman rekomendasi (5,0) dan terendah pada rasa privasi terjaga serta tampilan (4,0).
+  - Menyusun 5 temuan dan tindak lanjut (U1–U5), lalu melaporkannya ke App Engineer.
+- **Hasil / bukti:** Commit `1df2272` (hasil uji coba 5 pengguna); kartu Trello "Uji coba oleh 5 pengguna + formulir umpan balik".
+- **Kendala:** Versi aplikasi yang dipakai saat sesi uji belum dikonfirmasi dari laptop PM.
+- **Rencana besok:** Menyelesaikan Bab 5 Etika dan Privasi untuk laporan teknis.
+- **Durasi:** 3 jam
+  
