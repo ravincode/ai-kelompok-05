@@ -43,7 +43,7 @@ Kelompok 5 · Artificial Intelligence · S1 Informatika UNP · Disusun oleh Data
 | id_pinjam | INTEGER, PK | Nomor urut baris |
 | id_mhs | TEXT, FK -> mahasiswa | Pseudonim |
 | id_buku | TEXT, FK -> buku | Buku yang dipinjam |
-| urutan | INTEGER >= 0 | Urutan peminjaman; **urutan terbesar = peminjaman terakhir, disembunyikan saat evaluasi leave-one-out**. Bisa ada loncatan angka karena duplikat dibuang |
+| urutan | INTEGER >= 0 | Urutan peminjaman; **urutan terbesar = buku uji, urutan kedua terbesar = buku validasi, sisanya data latih**. Bisa ada loncatan angka karena duplikat dibuang |
 Batasan: unik (id_mhs, id_buku) dan unik (id_mhs, urutan).
 
 ## log_rekomendasi (diisi aplikasi Flask)
