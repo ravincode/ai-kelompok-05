@@ -86,8 +86,9 @@
 ### Minggu, 13 Desember 2026
 - **Dikerjakan:**
   - Menyusun Bab 3 Metodologi bagian Data: sumber dan jenis data, struktur lima tabel basis data, praproses (pembuangan duplikat 320 menjadi 295 transaksi, pengayaan deskripsi dari rata-rata 9,1 menjadi 39,2 kata), pseudonimisasi HMAC-SHA256, perbaikan K11, delapan pemeriksaan kualitas data, dan statistik data.
+  - Memperbaiki Bab 3 bagian Data berdasarkan masukan Model Engineer: rujukan pembagian data diganti menjadi subbab 3.5.1 dan Tabel 3.3 dilengkapi daftar ID 7 buku yang tidak pernah dipinjam.
   - Menyiapkan penjelasan bagian data untuk presentasi akhir (slide 3).
-- **Hasil / bukti:** Commit `817a594` (Bab 3 Metodologi bagian Data); kartu Trello "Laporan Bab 3 Metodologi bagian data".
+- **Hasil / bukti:** Commit `817a594` (Bab 3 Metodologi bagian Data) dan `18e3e92` (perbaikan); kartu Trello "Laporan Bab 3 Metodologi bagian data".
 - **Kendala:** Bab 3 diselesaikan melewati tenggat 11 Desember.
 - **Rencana besok:** Presentasi akhir; menjelaskan data dan pseudonimisasi.
-- **Durasi:** 2 jam
+- **Durasi:** 3 jam
