@@ -70,17 +70,6 @@
 - **Rencana besok:** Menyelesaikan Bab 5 Etika dan Privasi untuk laporan teknis.
 - **Durasi:** 3 jam
 
-  ### Sabtu, 12 Desember 2026
-- **Dikerjakan:**
-  - Mengumpulkan 5 peserta uji coba; sesi dijalankan oleh Ketua/PM, peserta mengisi Google Form.
-  - Merangkum jawaban Google Form menjadi laporan hasil uji coba pengguna (`docs/hasil_uji_pengguna.md`): 23 dari 25 percobaan tugas (92%) berhasil tanpa bantuan, rata-rata penilaian 4,46 dari 5, skor tertinggi pada keberagaman rekomendasi (5,0) dan terendah pada rasa privasi terjaga serta tampilan (4,0).
-  - Menyusun 5 temuan dan tindak lanjut (U1–U5), lalu melaporkannya ke App Engineer.
-  - Menyusun Bab 5 Etika dan Privasi (`docs/Bab 5 Etika dan Privasi.pdf`): identifikasi risiko, filter bubble, bias popularitas, privasi dan pelindungan data, hasil pengujian sistem, uji coba pengguna dengan dokumentasi foto (wajah disamarkan), ringkasan model card, dan kesimpulan.
-- **Hasil / bukti:** Commit `1df2272` (hasil uji coba 5 pengguna) dan `2f9b2a1` (Bab 5 Etika dan Privasi); kartu Trello "Uji coba oleh 5 pengguna + formulir umpan balik" dan "Laporan Bab 5 Etika dan Privasi".
-- **Kendala:** Waktu penyusunan Bab 5 mepet dengan tenggat pengumpulan.
-- **Rencana besok:** Gladi presentasi dan menyiapkan jawaban pertanyaan tentang etika dan privasi untuk presentasi akhir.
-- **Durasi:** 5 jam
-
 ### Minggu, 13 Desember 2026
 - **Dikerjakan:**
   - Memperbarui Bab 5 Etika dan Privasi: temuan ID tidak terdaftar yang tercatat di log dinyatakan sudah diperbaiki App Engineer (subbab 5.4 dan 5.8), sehingga konsisten dengan Bab 6 dan laporan teknis gabungan.
