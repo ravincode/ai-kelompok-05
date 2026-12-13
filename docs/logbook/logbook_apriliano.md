@@ -103,3 +103,38 @@
 - **Kendala:** Analisis filter bubble dan model card (Aqsha) belum masuk menjelang CP3; logbook Ishawal belum diperbarui sejak 4 Des.
 - **Rencana besok:** CP3 demo internal: menjadi penguji aplikasi dan mencatat bug; mulai laporan Bab 1 Pendahuluan.
 - **Durasi:** 3 jam
+
+### Kamis, 10 Desember 2026
+- **Dikerjakan:**
+  - Menyusun draf laporan Bab 1 Pendahuluan, Bab 2 Tinjauan Pustaka (5 penelitian terkait 2023–2025, sitasi APA 7th), Bab 6 Kesimpulan dan Saran, serta Abstrak.
+  - Menyiapkan CP3 (demo internal): alur demo, pembagian peran saat demo, dan jawaban empat pertanyaan checkpoint.
+  - Memantau progres repository: analisis filter bubble dan model card (Aqsha) masuk; tampilan web baru (Aziz) dicek dan temuan perbaikannya diteruskan ke App Engineer.
+- **Hasil / bukti:** Draf laporan Bab 1, 2, 6, dan Abstrak; papan Trello.
+- **Kendala:** Belum ada pengumuman jadwal CP3 dari dosen; Bab 3–4 belum masuk.
+- **Rencana besok:** Menagih Bab 3 dan Bab 4; memantau uji coba pengguna.
+- **Durasi:** 4 jam
+
+### Jumat, 11 Desember 2026
+- **Dikerjakan:** Menagih bab laporan ke setiap anggota dan memantau persiapan uji coba pengguna.
+- **Kendala:** Bab 3 dan Bab 4 belum masuk sampai tenggat 11 Desember.
+- **Rencana besok:** Menjalankan sesi uji coba pengguna.
+- **Durasi:** 1 jam
+
+### Sabtu, 12 Desember 2026
+- **Dikerjakan:** Menjalankan sesi uji coba aplikasi dengan peserta (bersama Data Engineer); peserta mengisi Google Form uji coba pengguna.
+- **Hasil / bukti:** Rekap `docs/hasil_uji_pengguna.md` (commit `1df2272`, disusun QA & Ethics Officer).
+- **Kendala:** Laporan teknis belum dapat disatukan karena Bab 3 dan Bab 4 belum masuk.
+- **Rencana besok:** Slide presentasi akhir, menyatukan laporan, README final, gladi.
+- **Durasi:** 2 jam
+
+### Minggu, 13 Desember 2026
+- **Dikerjakan:**
+  - Menyusun slide presentasi akhir (10 slide utama + 5 slide cadangan) sesuai aturan Modul 10: judul berupa kesimpulan, font minimal 18 pt, sekitar 30 kata per slide, naskah bicara setiap anggota di catatan pembicara.
+  - Menagih dan memeriksa bab laporan: Bab 3 bagian data (Ishawal), Bab 3 bagian model dan Bab 4 (Rachel), Bab 5 (Aqsha); memperbaiki ketidakcocokan rujukan antara Bab 3.1 dan Bab 3.5/4.3, serta status temuan privasi log di Bab 5.
+  - Menyatukan laporan teknis lengkap (sampul, daftar isi, Abstrak, Bab 1–6 dengan subbab 1.6 Sistematika Penulisan, Daftar Pustaka, Lampiran; 40 halaman).
+  - Memperbarui README final: cara menjalankan aplikasi dan tes, endpoint API, struktur folder, daftar dokumen, tim, dan link video demo.
+  - Memimpin gladi presentasi bersama seluruh anggota dengan stopwatch untuk memastikan durasi 10 menit.
+- **Hasil / bukti:** Commit `cea641e` (Abstrak, Bab 1, 2, 6), `a8d1d37` (laporan teknis lengkap dan slide akhir), `ce3813c` (README final); papan Trello.
+- **Kendala:** Beberapa bab masuk melewati tenggat, sehingga penyatuan laporan dilakukan di hari terakhir.
+- **Rencana besok:** Presentasi akhir 10 menit dan tanya jawab; refleksi individu dan peer assessment.
+- **Durasi:** 6 jam
