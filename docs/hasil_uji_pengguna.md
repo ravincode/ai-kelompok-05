@@ -13,8 +13,8 @@ Lima pengguna menyelesaikan kelima tugas; 23 dari 25 percobaan (92%) berhasil ta
 | Tanggal | 12 Desember 2026, pukul 17.04–17.52 WIB |
 | Peserta | 5 mahasiswa di luar Kelompok 5: 2 dari Informatika, 3 dari program studi lain |
 | Frekuensi meminjam buku | 3 tidak pernah, 1 kadang-kadang, 1 sering |
-| Pelaksana sesi | Apriliano Akhmad (Ketua/PM), memakai aplikasi di laptopnya. Laporan disusun oleh QA & Ethics Officer dari jawaban Google Form |
-| Versi aplikasi | Versi di laptop PM pada 12 Desember 2026; commit yang dipakai belum dikonfirmasi |
+| Pelaksana sesi | Apriliano Akhmad (Ketua/PM) dan Ishawal Zulkaedah Putri (Data Engineer). Laporan disusun oleh QA & Ethics Officer dari jawaban Google Form |
+| Versi aplikasi | Tampilan baru (commit `1aecfd1`, 10 Desember 2026), terlihat pada dokumentasi foto sesi uji |
 | Cara | Pelaksana sesi membacakan 5 tugas dan mencatat hasilnya; peserta mengisi penilaian dan pertanyaan terbuka di Google Form |
 | Privasi peserta | Formulir tidak meminta nama, NIM, kontak, maupun alamat email |
 
