@@ -43,3 +43,51 @@
 - **Kendala:** Berkas mentah sebelumnya dapat dicocokkan baris per baris dengan berkas pseudonim sehingga 30 dari 40 pseudonim dapat dibuka. Berkas masih ada di riwayat commit lama; karena datanya sintetis, riwayat tidak ditulis ulang, cukup didokumentasikan.
 - **Rencana besok:** Membantu QA memeriksa privasi data dan menyiapkan bahan Bab 3 laporan (data dan metode).
 - **Durasi:** 1 jam
+
+### Sabtu, 5 Desember 2026
+- **Dikerjakan:** Tidak ada pekerjaan proyek; menunggu Model Engineer menyelesaikan skema validasi.
+- **Durasi:** 0 jam
+
+### Minggu, 6 Desember 2026
+- **Dikerjakan:** Tidak ada pekerjaan proyek.
+- **Durasi:** 0 jam
+
+### Senin, 7 Desember 2026
+- **Dikerjakan:** Mengikuti pertemuan CP2 di kelas; menerima arahan dosen tentang papan Trello per peran dan penjelasan intisari tiap peran.
+- **Hasil / bukti:** `docs/logbook/notulen.md`
+- **Kendala:** Tidak ada.
+- **Rencana besok:** Memeriksa kartu Data Engineer di Trello.
+- **Durasi:** 2 jam
+
+### Selasa, 8 Desember 2026
+- **Dikerjakan:** Tidak ada pekerjaan proyek; tugas data sudah selesai, menunggu tahap laporan.
+- **Durasi:** 0 jam
+
+### Rabu, 9 Desember 2026
+- **Dikerjakan:** Tidak ada pekerjaan proyek.
+- **Durasi:** 0 jam
+
+### Kamis, 10 Desember 2026
+- **Dikerjakan:** Tidak ada pekerjaan proyek.
+- **Durasi:** 0 jam
+
+### Jumat, 11 Desember 2026
+- **Dikerjakan:** Tidak ada pekerjaan proyek; Bab 3 bagian data belum dikerjakan.
+- **Kendala:** Tenggat Bab 3 bagian data terlewat.
+- **Durasi:** 0 jam
+
+### Sabtu, 12 Desember 2026
+- **Dikerjakan:** Menjalankan sesi uji coba aplikasi dengan 2 dari 5 peserta: membacakan tugas uji, mendampingi peserta mencoba aplikasi, lalu meminta peserta mengisi Google Form uji coba pengguna.
+- **Hasil / bukti:** Jawaban peserta masuk ke rekap `docs/hasil_uji_pengguna.md` (commit `1df2272`, disusun QA & Ethics Officer) dan dokumentasi foto pada Bab 5.
+- **Kendala:** Tidak ada.
+- **Rencana besok:** Menyusun Bab 3 Metodologi bagian Data.
+- **Durasi:** 1 jam
+
+### Minggu, 13 Desember 2026
+- **Dikerjakan:**
+  - Menyusun Bab 3 Metodologi bagian Data: sumber dan jenis data, struktur lima tabel basis data, praproses (pembuangan duplikat 320 menjadi 295 transaksi, pengayaan deskripsi dari rata-rata 9,1 menjadi 39,2 kata), pseudonimisasi HMAC-SHA256, perbaikan K11, delapan pemeriksaan kualitas data, dan statistik data.
+  - Menyiapkan penjelasan bagian data untuk presentasi akhir (slide 3).
+- **Hasil / bukti:** Commit `817a594` (Bab 3 Metodologi bagian Data); kartu Trello "Laporan Bab 3 Metodologi bagian data".
+- **Kendala:** Bab 3 diselesaikan melewati tenggat 11 Desember.
+- **Rencana besok:** Presentasi akhir; menjelaskan data dan pseudonimisasi.
+- **Durasi:** 2 jam
