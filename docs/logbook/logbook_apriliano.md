@@ -131,6 +131,7 @@
 - **Dikerjakan:**
   - Menyusun slide presentasi akhir (10 slide utama + 5 slide cadangan) sesuai aturan Modul 10: judul berupa kesimpulan, font minimal 18 pt, sekitar 30 kata per slide, naskah bicara setiap anggota di catatan pembicara.
   - Menagih dan memeriksa bab laporan: Bab 3 bagian data (Ishawal), Bab 3 bagian model dan Bab 4 (Rachel), Bab 5 (Aqsha); memperbaiki ketidakcocokan rujukan antara Bab 3.1 dan Bab 3.5/4.3, serta status temuan privasi log di Bab 5.
+  - Membuat rilis v1.0 di GitHub sebagai versi final untuk presentasi akhir.
   - Menyatukan laporan teknis lengkap (sampul, daftar isi, Abstrak, Bab 1–6 dengan subbab 1.6 Sistematika Penulisan, Daftar Pustaka, Lampiran; 40 halaman).
   - Memperbarui README final: cara menjalankan aplikasi dan tes, endpoint API, struktur folder, daftar dokumen, tim, dan link video demo.
   - Memimpin gladi presentasi bersama seluruh anggota dengan stopwatch untuk memastikan durasi 10 menit.
