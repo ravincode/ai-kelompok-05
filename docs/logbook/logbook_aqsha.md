@@ -80,3 +80,13 @@
 - **Kendala:** Waktu penyusunan Bab 5 mepet dengan tenggat pengumpulan.
 - **Rencana besok:** Gladi presentasi dan menyiapkan jawaban pertanyaan tentang etika dan privasi untuk presentasi akhir.
 - **Durasi:** 5 jam
+
+### Minggu, 13 Desember 2026
+- **Dikerjakan:**
+  - Memperbarui Bab 5 Etika dan Privasi: temuan ID tidak terdaftar yang tercatat di log dinyatakan sudah diperbaiki App Engineer (subbab 5.4 dan 5.8), sehingga konsisten dengan Bab 6 dan laporan teknis gabungan.
+  - Memperbaiki laporan hasil uji coba pengguna: pelaksana sesi (Ketua/PM dan Data Engineer) dan versi aplikasi yang diuji (tampilan baru, commit `1aecfd1`).
+  - Mengikuti gladi presentasi akhir dan menyiapkan penjelasan slide 7 (pengujian) dan slide 8 (etika dan privasi).
+- **Hasil / bukti:** Commit `78c6b16` (pembaruan Bab 5 dan hasil uji coba pengguna); kartu Trello "Laporan Bab 5 Etika dan Privasi" dan "Uji coba oleh 5 pengguna + formulir umpan balik".
+- **Kendala:** Tidak ada.
+- **Rencana besok:** Presentasi akhir; menjelaskan pengujian, etika, dan privasi.
+- **Durasi:** 2 jam
