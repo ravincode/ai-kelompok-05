@@ -116,7 +116,7 @@ def rekomendasi(id_mhs):
         return jsonify({"status": "error", "error": "Database tidak dapat diakses."}), 500
 
     if mahasiswa is None:
-        write_log("/rekomendasi", 404, 0, id_mhs=id_mhs)
+        write_log("/rekomendasi", 404, 0, id_mhs=None)  # id tak terdaftar tidak disimpan (privasi)
         return jsonify({
             "status": "not_found",
             "error": f"Mahasiswa dengan ID {id_mhs} tidak ditemukan.",
@@ -184,7 +184,7 @@ def buku_mirip(id_buku):
 def cari_buku():
     query = request.args.get("q", "").strip()
     try:
-        hasil = get_service().search_books(query, k=10)
+        hasil = get_service().search_books(query, k=120)
         return jsonify(hasil), 200
     except Exception:
         app.logger.exception("Gagal mencari katalog.")
