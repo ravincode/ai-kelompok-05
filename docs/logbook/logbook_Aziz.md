@@ -27,7 +27,7 @@
 - **Rencana besok:** Demo aplikasi pada CP3 (kasus normal, personalisasi dimatikan, id tidak valid); mulai menyiapkan video demo.
 - **Durasi:** 4 jam
 
-- ### Kamis, 10 Desember 2026
+### Kamis, 10 Desember 2026
 
 - **Dikerjakan:**
   - Memperbarui tampilan antarmuka website sistem rekomendasi buku perpustakaan dengan konsep desain modern menggunakan nama **BookRec – Informatics Library**.
@@ -66,3 +66,23 @@
   - Pengujian setiap tombol dan alur penggunaan website secara langsung di browser masih perlu dilakukan.
 
 - **Durasi:** 1 jam.
+
+  
+### Jumat, 11 Desember 2026
+- **Dikerjakan:** Tidak ada pekerjaan proyek.
+- **Durasi:** 0 jam
+
+### Sabtu, 12 Desember 2026
+- **Dikerjakan:** Tidak ada pekerjaan proyek.
+- **Durasi:** 0 jam
+
+### Minggu, 13 Desember 2026
+- **Dikerjakan:**
+  - Merekam video demo aplikasi (±2 menit): jelajahi katalog dan detail buku, rekomendasi personal beserta alasannya, buku mirip, mode non-personal, dan ID tidak valid.
+  - Memperbaiki temuan QA dan audit tampilan: font cadangan agar tampilan tetap rapi tanpa internet, kontras warna teks abu-abu, log 404 tidak lagi menyimpan ID yang tidak terdaftar, katalog "Lihat semua buku" menampilkan 120 buku, label koleksi "120", dan latensi memakai koma desimal.
+  - Memindahkan panduan tampilan web ke `docs/PANDUAN_TAMPILAN_WEB.md`, lalu mengembalikan database bersih setelah log percobaan ikut ter-commit.
+  - Menguji ulang: seluruh uji lulus (13 lulus, 1 xpass) dan semua fitur dicoba langsung di browser.
+- **Hasil / bukti:** Commit `932cb26` (perbaikan kode) dan `15535c4` (database bersih dan panduan dipindah); video demo dikirim ke Ketua/PM.
+- **Kendala:** Log percobaan sempat ikut ter-commit di database; sudah dikembalikan ke versi bersih.
+- **Rencana besok:** Demo aplikasi pada presentasi akhir (slide 6).
+- **Durasi:** 3 jam
