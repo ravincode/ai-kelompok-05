@@ -79,9 +79,48 @@
 ### Rabu, 9 Desember 2026
 - **Dikerjakan:**
   - Menyelesaikan kartu **K42**: menyeragamkan istilah `"Varian 3a"` → `"E5"` dan `"leave-one-out"` → `"uji final (profil latih + validasi, buku terakhir sebagai uji)"` pada `src/error_analysis.py`, membangkitkan ulang `results/analisis_kesalahan.md` secara otomatis, serta memverifikasi `src/test_model.py` lulus (`exit code 0`).
+  - Melakukan pemindaian menyeluruh dan pembersihan lanjutan K42 pada sisa istilah lama di docstring `src/recommender.py` dan `src/evaluate.py`, membangkitkan ulang `models/recommender_model.joblib`, memverifikasi angka `results/` tetap identik, serta melampirkan bukti kedua commit K42 (`1d3049b` dan `295159b`) ke kartu Trello.
   - Melakukan pemeriksaan progres proyek menyeluruh dan mengecek integrasi aplikasi Flask milik App Engineer (`src/app.py`, `templates/index.html`, `static/script.js`) terhadap artefak `models/recommender_model.joblib` (`load_recommender()`, `?personal=0`, *cold start*, dan log SQLite) — seluruhnya aman dan konsisten.
   - Melengkapi entri logbook harian pribadi (`docs/logbook/logbook_rachel.md`) untuk tanggal 6–9 Desember 2026.
-- **Hasil / bukti:** Kartu K42; commit `1d3049b` (`fix(model): seragamkan istilah E5 dan uji final pada error analysis (K42)`); berkas `src/error_analysis.py`, `results/analisis_kesalahan.md`, dan `docs/logbook/logbook_rachel.md`.
+- **Hasil / bukti:** Kartu K42; commit `1d3049b`, `f041014`, dan `295159b`; berkas `src/error_analysis.py`, `src/recommender.py`, `src/evaluate.py`, `models/recommender_model.joblib`, `results/analisis_kesalahan.md`, dan `docs/logbook/logbook_rachel.md`; lampiran bukti commit di kartu Trello.
 - **Kendala:** Tidak ada.
-- **Rencana besok:** Menautkan commit K42 dan logbook ke papan Trello, mengikuti demo internal CP3 (10 Des) sambil *standby* dukungan teknis integrasi Flask, serta mulai menyusun draf laporan akhir sesuai pembagian Modul 10 — **Bab 3 Metodologi (K31, bersama Ishawal)** dan **Bab 4 Hasil dan Pembahasan (K32)** menjelang tenggat 11 Desember.
+- **Rencana besok:** Mengikuti koordinasi demo internal CP3 (10 Des) sambil *standby* dukungan teknis integrasi Flask & QA, serta menyiapkan bahan laporan akhir **Bab 3 Metodologi (K31, bersama Ishawal)** dan **Bab 4 Hasil dan Pembahasan (K32)**.
+- **Durasi:** 2,5 jam
+
+### Kamis, 10 Desember 2026
+- **Dikerjakan:**
+  - Melakukan koordinasi dukungan teknis Model Engineer menjelang demo internal (**CP3**).
+  - Memverifikasi kesiapan integrasi artefak `models/recommender_model.joblib` dengan aplikasi Flask (`src/app.py`) milik App Engineer serta mendukung validasi skenario QA & Ethics Officer (*cold start*, mode non-personal `?personal=0`, serta konsistensi angka metrik model `E5` untuk analisis *filter bubble* dan *model card*).
+- **Hasil / bukti:** Integrasi model `E5` pada aplikasi Flask dan skenario uji QA/Ethics berjalan konsisten tanpa perubahan pada artefak `models/recommender_model.joblib`.
+- **Kendala:** Tidak ada.
+- **Rencana besok:** Menyusun draf laporan akhir **Bab 3 Metodologi (bagian Model)** (K31) dan **Bab 4 Hasil dan Pembahasan** (K32).
+- **Durasi:** 1,5 jam
+
+### Jumat, 11 Desember 2026
+- **Dikerjakan:**
+  - Menyusun draf **Laporan Bab 3 (Metodologi bagian Model)** dan **Bab 4 (Hasil dan Pembahasan)** dalam format standar monokrom hitam-putih pada berkas lokal `docs/laporan_bab3_model_bab4_rachel.docx`.
+  - Memastikan seluruh tabel evaluasi 3-split (Latih–Validasi–Uji), perbandingan `E0–E6`, hasil uji final model `E5`, dan analisis kesalahan disusun langsung dari sumber tunggal `results/hasil_evaluasi.md` dan `results/analisis_kesalahan.md`.
+- **Hasil / bukti:** Kartu K31, K32 (draf lokal `docs/laporan_bab3_model_bab4_rachel.docx`, belum di-commit ke repository).
+- **Kendala:** Menunggu penomoran akhir subbab dan tabel dari Bab 3 bagian Data milik Ishawal agar nomor subbab dan tabel menyambung rapi.
+- **Rencana besok:** Menyelaraskan penomoran subbab dan tabel Bab 3 bagian Model dengan bagian Data Engineer serta mengecek ulang konsistensi angka laporan akhir (L6).
+- **Durasi:** 3 jam
+
+### Sabtu, 12 Desember 2026
+- **Dikerjakan:**
+  - Menyelaraskan struktur dan penomoran draf laporan Bab 3 bagian Model (`3.2`–`3.5`) serta penomoran tabel (dimulai dari `Tabel 3.4` dan seterusnya) agar menyambung langsung dari Bab 3 bagian `3.1 Data` (`Tabel 3.3 Statistik data`) milik Data Engineer (Ishawal).
+  - Memverifikasi ulang konsistensi istilah (`E5`, skema 3-split Latih–Validasi–Uji, uji final) dan seluruh angka metrik pada draf laporan sebelum diekspor ke PDF untuk luaran **L6**.
+- **Hasil / bukti:** Kartu K31, K32 (revisi final draf lokal siap ekspor PDF untuk penggabungan laporan akhir L6).
+- **Kendala:** Pengunggahan PDF akhir ke repository dijadwalkan bersama kompilasi laporan tim keesokan harinya.
+- **Rencana besok:** Mengunggah `docs/laporan_bab3_model_bab4_rachel.pdf` ke repository, memperdalam pemahaman teknis model `E5`, serta melakukan persiapan gladi presentasi akhir dan bank jawaban checkpoint (K36).
 - **Durasi:** 2 jam
+
+### Minggu, 13 Desember 2026
+- **Dikerjakan:**
+  - Mengekspor dan mengunggah laporan final Bab 3 bagian Model dan Bab 4 (`docs/laporan_bab3_model_bab4_rachel.pdf`) ke repository untuk dikompilasi ke `docs/Laporan Teknis Kelompok 5.pdf` (L6).
+  - Mendalami kembali alur teknis model `E5` (TF-IDF `2× judul + deskripsi_diperkaya`, `n-gram (1,2)`, `sublinear_tf`, Cosine Similarity, *re-ranking* maks. 3 buku/topik, skema evaluasi 3-split Latih–Validasi–Uji, metrik `HitRate@5 = 0,225`, keberagaman `2,33`, *coverage* `75,0%`, analisis kesalahan, dan *cold start*).
+  - Mempersiapkan **gladi presentasi** bagian Model Engineer (~2 menit) serta melatih jawaban untuk 4 pertanyaan wajib *checkpoint* dan tanya jawab dosen menjelang presentasi akhir Senin, 14 Desember 2026.
+  - Memperbarui logbook harian pribadi (`docs/logbook/logbook_rachel.md`) sampai 13 Desember 2026.
+- **Hasil / bukti:** Kartu K31, K32, K36; commit `99941ec` (`docs: tambah laporan Bab 3 bagian model dan Bab 4 (Rachel)`); berkas `docs/laporan_bab3_model_bab4_rachel.pdf` dan `docs/logbook/logbook_rachel.md`.
+- **Kendala:** Tidak ada.
+- **Rencana besok:** Mengikuti presentasi akhir tatap muka (10 menit + 5 menit tanya jawab) serta menyelesaikan refleksi individu dan *peer assessment* (L7 / K37).
+- **Durasi:** 2,5 jam
