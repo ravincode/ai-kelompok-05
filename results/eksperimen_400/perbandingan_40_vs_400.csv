@@ -1,0 +1,4 @@
+Kode,Model,HitRate5_40,HitRate5_400,Delta_HitRate5,CI95_Margin_40,CI95_Margin_400,Precision5_40,Precision5_400,Delta_Precision5,Keberagaman_40,Keberagaman_400,Delta_Keberagaman,Mhs1Topik_Pct_40,Mhs1Topik_Pct_400,Coverage_Pct_40,Coverage_Pct_400,Delta_Coverage_Pct,PaparanPopuler_Pct_40,PaparanPopuler_Pct_400,Latensi_ms_400
+E0,Baseline Populer,0.025,0.0425,0.0175,0.0622,0.0202,0.165,0.2045,0.0395,4.92,4.08,-0.84,0.0,0.0,5.8,7.5,1.7,100.0,100.0,0.005
+E1,TF-IDF Standar (judul + deskripsi_asli),0.225,0.1425,-0.0825,0.1259,0.0343,1.0,0.9895,-0.0105,1.12,1.17,0.05,87.5,84.2,72.5,100.0,27.5,24.5,24.2,0.648
+E5,E2 + Re-ranking Keberagaman (maks 3/topik),0.225,0.135,-0.09,0.1259,0.0335,0.81,0.854,0.044,2.33,2.28,-0.05,0.0,0.0,75.0,100.0,25.0,30.0,21.9,0.667
