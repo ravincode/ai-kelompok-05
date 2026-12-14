@@ -124,3 +124,16 @@
 - **Kendala:** Tidak ada.
 - **Rencana besok:** Mengikuti presentasi akhir tatap muka (10 menit + 5 menit tanya jawab) serta menyelesaikan refleksi individu dan *peer assessment* (L7 / K37).
 - **Durasi:** 2,5 jam
+
+
+### Senin, 14 Desember 2026
+- **Dikerjakan:**
+  - **Presentasi Akhir & Tanya Jawab :** Melaksanakan presentasi akhir Kelompok 5 sebagai Model Engineer dengan memaparkan Slide 4 (cara kerja model *Content-Based Filtering* TF-IDF `E5` dan skema evaluasi 3-split Latih–Validasi–Uji) serta Slide 5 (hasil uji final 40 mahasiswa), dilanjutkan sesi tanya jawab bersama dosen pengampu.
+  - **Tindak Lanjut Revisi Dosen (pasca-presentasi):** Menindaklanjuti arahan dosen untuk menguji skalabilitas model pada **400 mahasiswa** (2.967 transaksi bersih ber-pseudonim `HMAC-SHA256`, katalog tetap 120 buku) melalui `src/siapkan_data_400.py`, mengevaluasi ulang model final `E5` dengan skema 3-split yang sama melalui `src/evaluasi_400.py` (memverifikasi matriks TF-IDF 100% identik dengan `models/recommender_model.joblib`), serta menyusun laporan perbandingan dan grafik monokrom 40 vs 400 mahasiswa melalui `src/bandingkan_40_vs_400.py`.
+  - Memperbarui dokumentasi reproduksi eksperimen 400 mahasiswa pada `README.md` dan melengkapi entri logbook harian `docs/logbook/logbook_rachel.md`.
+- **Hasil / bukti:**
+  - Hasil eksperimen 400 mahasiswa (`results/eksperimen_400/perbandingan_40_vs_400.md`): **`E5` tetap menang secara objektif** pada tahap validasi 400 mahasiswa; pada Uji Final menghasilkan `HitRate@5 = 0,1350` (54/400, > 3× baseline `E0` `0,0425`, margin galat 95% CI menyempit ke `±0,034`), `Precision@5 = 0,8540`, `Keberagaman = 2,28` topik (`0,0%` *filter bubble* vs `84,2%` pada `E1`), `Coverage = 100,0%` (120/120 buku), paparan buku populer `21,9%`, dan latensi inferensi `0,667 ms/mhs`.
+  - Berkas baru yang ditambahkan: `src/siapkan_data_400.py`, `src/evaluasi_400.py`, `src/bandingkan_40_vs_400.py`, `data/eksperimen_400/`, dan `results/eksperimen_400/`; pembaruan `README.md` dan `docs/logbook/logbook_rachel.md` (siap di-commit ke repository).
+- **Kendala:** Tidak ada.
+- **Rencana besok:** Menyelesaikan pengisian refleksi individu dan *peer assessment* (L7 / K37) serta memastikan seluruh bukti revisi 400 mahasiswa ter-push rapi ke repository.
+- **Durasi:** 3 jam

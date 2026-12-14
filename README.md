@@ -61,6 +61,18 @@ Skrip evaluasi menulis ulang berkas di `results/` dan `reports/`; angkanya sama 
 
 > **Jangan jalankan `scripts/siapkan_data.py`** tanpa folder `rahasia/` milik Data Engineer. Tanpa kunci rahasia yang sama, skrip akan membuat pseudonim baru dan hasil evaluasi tidak lagi cocok.
 
+### Eksperimen Skalabilitas 400 Mahasiswa
+
+Untuk menindaklanjuti pengujian skala besar (400 mahasiswa, 2.967 transaksi bersih, katalog tetap 120 buku) tanpa mengubah dataset lama 40 mahasiswa maupun artefak `models/recommender_model.joblib`, jalankan 3 skrip berikut secara berurutan dari root proyek:
+
+```bash
+python src/siapkan_data_400.py
+python src/evaluasi_400.py
+python src/bandingkan_40_vs_400.py
+```
+
+Laporan perbandingan lengkap dan grafik monokrom 40 vs 400 mahasiswa tersedia di [`results/eksperimen_400/perbandingan_40_vs_400.md`](results/eksperimen_400/perbandingan_40_vs_400.md) serta [`results/eksperimen_400/grafik_perbandingan_40_vs_400.png`](results/eksperimen_400/grafik_perbandingan_40_vs_400.png).
+
 ## Struktur folder
 
 ```text
